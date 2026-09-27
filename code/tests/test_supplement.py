@@ -32,6 +32,10 @@ def make_base(tmp, unscorable=False):
     inst = {'W1-01': 'U1', 'W1-02': 'U1', 'W2-01': 'U2', 'W2-02': 'U3', 'W3-01': 'U3', 'W3-02': 'U2'}
     for c in cases:
         w(base / f'inputs/{c}.json', {'case_id': c, 'institution': inst[c]})
+    # The stratum the frozen analysis uses for the "route every judgment case" baseline; W3-01 and W3-02 are
+    # validator-partial, as in the real control profiles.
+    w(base / 'protocol/control_profiles.json',
+      {c: {'stratum': 'validator_partial' if c.startswith('W3') else 'judgment_dominant'} for c in cases})
     key, imported, paths, scores, timing_assign = [], [], [], [], []
     i = 0
     for c in cases:

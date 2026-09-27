@@ -1,0 +1,7 @@
+{
+  "judge_id": "K159",
+  "case_id": "W1-08",
+  "status": "SCORED",
+  "criteria": [
+    {
+     

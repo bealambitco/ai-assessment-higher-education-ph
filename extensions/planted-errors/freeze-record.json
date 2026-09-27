@@ -1,0 +1,9 @@
+{
+  "frozen_at": "2026-09-27T08:48:45+08:00",
+  "note": "Written before any planted answer was run through a check.",
+  "sha256": {
+    "extensions/planted-errors/SPECIFICATION.md": "e904e4f484ed3ae5dcd73853b65e14b6be78ba4953dfb0205e7c8fc70ae87c07",
+    "code/extensions/planted_errors/run.py": "f4662586099ecfb52307870018d5cbd62633f3d9f000a8386a656b34edc3447f",
+    "code/extensions/revised_checks/checks.py": "fe70366084c076c480a0e105e7d4fbb333d127b93f9eb15f4d7d8745de13e0f9"
+  }
+}

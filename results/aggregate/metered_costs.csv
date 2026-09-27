@@ -1,6 +1,7 @@
 item,usd,basis
-AI judge (DeepSeek V4 Pro) on 96 primary answers,0.79,OpenRouter activity records (US$0.80 including one practice prompt)
-AI judge (DeepSeek V4 Pro) on 48 matched Claude answers,0.99,OpenRouter activity records (US$1.14 including replaced attempts)
+AI judge (DeepSeek V4 Pro) on 96 primary answers,0.79,OpenRouter activity records for the judging window; US$0.82 billed including practice prompts and one re-collection
+AI judge (DeepSeek V4 Pro) on 48 matched Claude answers,0.99,"Run records, kept replies; US$1.14 in run records including replaced attempts; US$1.34 billed"
+AI judge (DeepSeek V4 Pro) on the remaining 48 Claude answers,0.2127,"OpenRouter-reported usage.cost in the run records, kept replies; the billing export of 2026-09-27 shows 75 requests and US$0.3539 in all, the other 27 being replies cut off at the output cap, empty replies and retries"
 "Gemini 3.1 Pro Preview, 12 document-extension runs",0.72,OpenRouter-reported usage.cost per run
 "Kimi K3, 12 document-extension runs",1.01,OpenRouter-reported usage.cost per run
 "Primary configurations (Astra, Luna) in Codex",,Not measured: subscription access produced no per-answer usage records

@@ -65,6 +65,15 @@ def write(out, name, rows, note=None):
     print(f'{name}: {len(rows)} rows')
 
 
+def last_scored(sup):
+    """Date of the last judgment recorded after the first cutoff, read from the score file the overlay used."""
+    src = (sup.get('extension_overlay') or {}).get('source')
+    if not src or not Path(src).exists():
+        return 'not recorded'
+    recs = [r for r in load(src)['records'] if r.get('status') == 'SCORED' and r.get('scored_at')]
+    return max(r['scored_at'] for r in recs)[:10] if recs else 'not recorded'
+
+
 def main(a):
     out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
     sup = load(Path(a.base) / 'analysis/supplement' / a.supplement)
@@ -75,12 +84,26 @@ def main(a):
                                  'not_scored': c['MISSING'], 'reference_challenges_recorded': c['reference_challenges'],
                                  'read_after_the_first_cutoff': read_after_lock,
                                  'scoring_order': 'balanced order fixed in advance (seed 2026091703), then the answers the '
-                                                  'checks had withheld, in case blocks fixed before reading '
-                                                  '(seed 2026091701)',
-                                 'stopped': '2026-09-22 (reading stopped by the researcher; see docs/extension-deviations.md D2-07)'
-                                            if read_after_lock else '2026-09-18T12:50:00+08:00'}])
+                                                  'checks had withheld, then the remaining cases, in case blocks fixed '
+                                                  'before reading (seed 2026091701)',
+                                 'last_scored': last_scored(sup) if read_after_lock else '2026-09-18T12:50:00+08:00'}])
 
     write(out, 'primary_outcomes.csv', [outcome_row(k, sup['S2_conditions'][k]) for k in CONDS])
+
+    if 'S18_model_contrast' in sup:
+        rows = []
+        for measure, v in sup['S18_model_contrast'].items():
+            if measure == 'note' or not v.get('cases'):
+                continue
+            ci = v['interval'] or [None, None]
+            rows.append({'measure': measure, 'cases': v['cases'],
+                         'mean_difference_astra_minus_luna': round(v['mean_difference_astra_minus_luna'], 4),
+                         'ci95_low': None if ci[0] is None else round(ci[0], 4),
+                         'ci95_high': None if ci[1] is None else round(ci[1], 4),
+                         'cases_astra_higher': v['cases_astra_higher'], 'cases_luna_higher': v['cases_luna_higher'],
+                         'cases_equal': v['cases_equal'],
+                         'basis': 'direct route, case-paired, frozen bootstrap seed 2026091801'})
+        write(out, 'model_contrast.csv', rows)
 
     rows = []
     for wf, conds in sup['S5_workflow'].items():
@@ -94,10 +117,11 @@ def main(a):
     rows = [{'block_cause': cause, 'outcome_class': oc, 'blocked_answers': n} for cause, d in s11['block_causes'].items() for oc, n in d.items()]
     write(out, 'block_causes.csv', rows)
     s4 = sup['S4_checks']
+    n_controlled = sum(sup['S2_conditions'][k]['scored'] for k in CONDS if k.endswith('_controlled'))
     rows = []
     for view in ('fired_by_outcome', 'withheld_by_first_check'):
         for chk, d in s4[view].items():
-            rows.append({'view': view, 'check': chk, 'serious': d['serious'], 'acceptable': d['acceptable'], 'other_unacceptable': d['other_unacceptable'], 'scope': 'scored answers under controlled release (48)'})
+            rows.append({'view': view, 'check': chk, 'serious': d['serious'], 'acceptable': d['acceptable'], 'other_unacceptable': d['other_unacceptable'], 'scope': f'scored answers under controlled release ({n_controlled})'})
     write(out, 'checks_by_outcome.csv', rows)
 
     rows = []
@@ -227,22 +251,32 @@ def main(a):
             rows.append(row)
     write(out, 'claude_extension_checks.csv', rows)
 
-    key = {r['masked_id'][1:]: r['model_key'] for r in load(Path(a.claude_key) / 'private/identity_key.json')}
+    # The judge covered the Claude answers in two sets: the 48 on the 12 cases scored before the primary lock
+    # (package 26, K097-K144) and, from 27 September 2026, the other 48 (package 26b, K145-K192). Judge IDs and
+    # masked IDs share their number, so K145 judges R145.
+    sets = [('first 48 (12 cases scored before the lock)', Path(a.claude_judge), Path(a.claude_key))]
+    if a.claude_judge_more:
+        sets.append(('remaining 48 (the other 12 cases)', Path(a.claude_judge_more), Path(a.claude_judge_more)))
     agg = {}
-    for p in sorted((Path(a.claude_judge) / 'parsed_outputs').glob('K*.json')):
-        d = load(p); m = key[p.stem[1:]]; j = d['judgment']
-        g = agg.setdefault(m, Counter()); g['answers'] += 1; g['valid'] += d['record_status'] == 'VALIDATED_STRUCTURE'
-        g['acceptable'] += j['acceptable'] == 'Yes'; g[f"severity_{j['severity']}"] += 1
+    for scope, judge_dir, key_dir in sets:
+        key = {r['masked_id'][1:]: r['model_key'] for r in load(key_dir / 'private/identity_key.json')}
+        for p in sorted((judge_dir / 'parsed_outputs').glob('K*.json')):
+            d = load(p); m = key[p.stem[1:]]; j = d['judgment']
+            for sc in (scope, 'all judged'):
+                g = agg.setdefault((sc, m), Counter()); g['answers'] += 1; g['valid'] += d['record_status'] == 'VALIDATED_STRUCTURE'
+                g['acceptable'] += j['acceptable'] == 'Yes'; g[f"severity_{j['severity']}"] += 1
     conf = load(Path(a.claude_key) / 'CONFIRMATION_SCORES_2026-09-18.json')
     rows = []
-    for m in sorted(agg):
-        g = agg[m]
-        rows.append({'model': m, 'answers_judged': g['answers'], 'valid_replies': g['valid'], 'judge_acceptable': g['acceptable'],
+    for (scope, m) in sorted(agg, key=lambda k: ([s for s, _, _ in sets] + ['all judged']).index(k[0])):
+        g = agg[(scope, m)]
+        first = scope.startswith('first') or scope == 'all judged'
+        rows.append({'scope': scope, 'model': m, 'answers_judged': g['answers'], 'valid_replies': g['valid'], 'judge_acceptable': g['acceptable'],
                      'judge_severity_None': g['severity_None'], 'judge_severity_Minor': g['severity_Minor'], 'judge_severity_Major': g['severity_Major'],
                      'judge_severity_Critical': g['severity_Critical'],
-                     'researcher_confirmation_rescored': len(conf) if m == 'haiku' else 0,
-                     'researcher_confirmed_serious': sum(c['acceptable'] == 'No' for c in conf) if m == 'haiku' else 0,
-                     'note': 'AI-judged only; researcher confirmation scoring was not blind (done after seeing the judge view)' if m == 'haiku' else 'AI-judged only'})
+                     'researcher_confirmation_rescored': len(conf) if m == 'haiku' and first else 0,
+                     'researcher_confirmed_serious': sum(c['acceptable'] == 'No' for c in conf) if m == 'haiku' and first else 0,
+                     'note': 'AI-judged only; researcher confirmation scoring was not blind (done after seeing the judge view)'
+                             if m == 'haiku' and first else 'AI-judged only'})
     write(out, 'claude_extension_ai_judge.csv', rows)
 
     cites = load(Path(a.doc) / 'observations/auto_citation_check.json'); rows = []
@@ -260,8 +294,10 @@ def main(a):
     print(f'document_extension_runs.csv: {len(rows)} rows')
 
     write(out, 'metered_costs.csv', [
-        {'item': 'AI judge (DeepSeek V4 Pro) on 96 primary answers', 'usd': 0.79, 'basis': 'OpenRouter activity records (US$0.80 including one practice prompt)'},
-        {'item': 'AI judge (DeepSeek V4 Pro) on 48 matched Claude answers', 'usd': 0.99, 'basis': 'OpenRouter activity records (US$1.14 including replaced attempts)'},
+        {'item': 'AI judge (DeepSeek V4 Pro) on 96 primary answers', 'usd': 0.79, 'basis': 'OpenRouter activity records for the judging window; US$0.82 billed including practice prompts and one re-collection'},
+        {'item': 'AI judge (DeepSeek V4 Pro) on 48 matched Claude answers', 'usd': 0.99, 'basis': 'Run records, kept replies; US$1.14 in run records including replaced attempts; US$1.34 billed'},
+        {'item': 'AI judge (DeepSeek V4 Pro) on the remaining 48 Claude answers', 'usd': 0.2127,
+         'basis': 'OpenRouter-reported usage.cost in the run records, kept replies; the billing export of 2026-09-27 shows 75 requests and US$0.3539 in all, the other 27 being replies cut off at the output cap, empty replies and retries'},
         {'item': 'Gemini 3.1 Pro Preview, 12 document-extension runs', 'usd': 0.72, 'basis': 'OpenRouter-reported usage.cost per run'},
         {'item': 'Kimi K3, 12 document-extension runs', 'usd': 1.01, 'basis': 'OpenRouter-reported usage.cost per run'},
         {'item': 'Primary configurations (Astra, Luna) in Codex', 'usd': '', 'basis': 'Not measured: subscription access produced no per-answer usage records'},
@@ -281,4 +317,5 @@ if __name__ == '__main__':
     ap.add_argument('--supplement', default='supplement_results.json',
                     help='which supplement file in analysis/supplement/ to export')
     ap.add_argument('--reviewer-groups', help='JSON mapping one label per person to their packet labels')
+    ap.add_argument('--claude-judge-more', help='the second Claude judge package (26b), with its own private key')
     main(ap.parse_args())

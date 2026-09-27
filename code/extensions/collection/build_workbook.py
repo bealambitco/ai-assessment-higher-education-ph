@@ -518,7 +518,7 @@ def answers_read_sheet(wb, src):
             ["Of those, read", head["now_read"]],
             ["Judged acceptable", head["acceptable"]],
             ["Judged serious (Major or Critical)", head["serious"]],
-            ["Still unread", head["still_unread"]],
+            ["Withheld answers still unread", head["still_unread"]],
             ["Released by the revised checks", head["released_by_the_revised_checks"]]]
     _, _, r = table(ws, r, ["Measure", "Answers"], rows, [None, INT], bold_first=True)
     r = note(ws, r - 1, "Source: analysis/scoring_results.json. Withheld = blocked, or routed to a person. "
@@ -547,8 +547,7 @@ def answers_read_sheet(wb, src):
     _, _, r = table(ws, r, ["Configuration", "Release route", "Acceptable", "Not read", "Serious answers released",
                             "Useful releases", "Acceptable answers withheld", "of those, routed", "of those, blocked"],
                     rows, bold_first=True)
-    r = note(ws, r - 1, "Denominator 48, every answer scheduled for that configuration; answers nobody has read stay "
-                        "in it. The same answer appears in both routes, so a difference between the routes is the "
+    r = note(ws, r - 1, "Denominator 48, every answer scheduled for that configuration, all of them scored. The same answer appears in both routes, so a difference between the routes is the "
                         "checks and nothing else.")
     r += 1
 
@@ -562,8 +561,9 @@ def answers_read_sheet(wb, src):
     eff = sc["reading_effort"]
     note(ws, r, f"Reading the {eff['answers_read']} answers took a median of {eff['seconds_median']:.0f} seconds each "
                 f"({eff['seconds_min']:.0f} to {eff['seconds_max']:.0f}), {eff['seconds_total'] / 60:.0f} minutes in "
-                "all, with the clock running only while an answer was open. Reading stopped on 22 September 2026 "
-                "before the planned cutoff; see docs/extension-deviations.md, D2-07.")
+                "all, with the clock running only while an answer was open. Scoring was completed on "
+                f"{(sc.get('last_judgment_recorded') or '')[:10]} with every primary answer scored; see "
+                "docs/extension-deviations.md, D2-07 and D2-11.")
     return ws
 
 
@@ -1150,8 +1150,8 @@ def readme(ws, src, day):
                               "answers, and are labelled as a different arm wherever they sit beside extension rows."),
         ("Arm B, the answers the checks withheld",
          "Every answer the frozen checks withheld in the primary comparison has been read against the same keys "
-         "and criteria, including the ten nobody had read. Reading stopped on 22 September 2026 before the "
-         "planned cutoff (docs/extension-deviations.md, D2-07)."),
+         "and criteria, including the ten nobody had read, followed by the remaining answers case by case, so "
+         "all 96 primary answers are now scored (docs/extension-deviations.md, D2-07 and D2-11)."),
         ("Arm A, revised checks", "The four frozen release checks were revised to the recommendation the paper itself "
                                   "makes in Section 6.3, specified and hashed before the run, and applied to the 192 "
                                   "answers already collected. No new answers, no paid calls, no score revised."),

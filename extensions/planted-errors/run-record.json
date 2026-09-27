@@ -1,0 +1,8 @@
+{
+  "run_at": "2026-09-27T08:48:46+08:00",
+  "freeze_record": "extensions/planted-errors/freeze-record.json",
+  "base_answers_released": 78,
+  "base_answers_routed": 11,
+  "planted_answers": 355,
+  "note": "Deterministic: the same planted answers always receive the same decisions."
+}

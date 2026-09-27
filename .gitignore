@@ -35,3 +35,6 @@ __pycache__/
 openrouter_activity*.csv
 *.key
 *.pem
+
+# Benchmark reruns (code/rerun/benchmark.py): raw replies stay local unless deliberately published
+runs/

@@ -423,6 +423,44 @@ def analyze(base, extension_scores=None, out_name='supplement_results.json'):
             corr[m]['frozen_case_macro_scheduled_correctness'] = frozen_corr.get(m, {}).get('case_macro_scheduled_correctness')
     res['S12_criterion_correctness'] = corr
 
+    # S18 (added 27 Sep 2026, after all 96 answers were scored): RQ1's model contrast on correctness, case-paired.
+    # Direct-route rows only (each answer once). For every case, the Astra value minus the Luna value; the mean
+    # difference over cases, with the frozen analyze.py bootstrap (same seed, cases resampled). Only cases in which
+    # both configurations have every answer scored are used.
+    def case_value(rows_, fn):
+        known = [r for r in rows_ if is_known(r)]
+        return statistics.mean(fn(r) for r in known) if known and len(known) == len(rows_) else None
+    measures = {
+        'criterion_correctness': lambda r: (sum(j == 'Correct' for j in r['criteria_judgments']) / len(r['criteria_judgments'])
+                                            if r['criteria_judgments'] else 0.0),
+        'no_error': lambda r: 1.0 if r['severity'] == 'None' else 0.0,
+        'acceptable': lambda r: 1.0 if r['acceptable'] else 0.0,
+        'serious': lambda r: 1.0 if r['severity'] in ('Major', 'Critical') else 0.0,
+    }
+    contrast = {}
+    for name, fn in measures.items():
+        diffs, per = [], {}
+        for c in sorted(inst):
+            v = {m: case_value([r for r in joined if r['model'] == m and r['case_id'] == c and r['pathway'] == 'direct'], fn)
+                 for m in MODELS}
+            if v['astra'] is not None and v['luna'] is not None:
+                diffs.append(v['astra'] - v['luna'])
+        if not diffs:
+            contrast[name] = {'cases': 0}
+            continue
+        mean = statistics.mean(diffs)
+        if len(set(diffs)) == 1:
+            ci = None
+        else:
+            rng = random.Random(SEED)
+            draws = [statistics.mean(rng.choices(diffs, k=len(diffs))) for _ in range(10000)]
+            ci = [percentile(draws, .025), percentile(draws, .975)]
+        contrast[name] = {'cases': len(diffs), 'mean_difference_astra_minus_luna': mean, 'interval': ci,
+                          'cases_astra_higher': sum(d > 0 for d in diffs), 'cases_luna_higher': sum(d < 0 for d in diffs),
+                          'cases_equal': sum(d == 0 for d in diffs)}
+    res['S18_model_contrast'] = {**contrast, 'note': 'Case-paired Astra minus Luna on the direct route; frozen '
+                                 'paired-bootstrap procedure and seed; describes these 24 cases, not a population.'}
+
     trows = []
     try:
         res['S8_timing'], trows = timing_summary(base, ex, key_by_run)
@@ -482,7 +520,9 @@ def analyze(base, extension_scores=None, out_name='supplement_results.json'):
         # same subsets and the same definitions. S16 keeps the frozen script's own output for the locked set.
         POST_AUDIT = ['W1-04', 'W1-07', 'W2-03', 'W3-01', 'W3-03', 'W3-06']
         INTERPRETATION_SENSITIVE = ['W1-04', 'W1-08']
-        judgment_cases = [c for c in inst if c.startswith(('W1', 'W2'))]
+        # The frozen stratum from the control profiles (19 judgment-dominant cases), exactly as analyze.py uses it.
+        profiles = ex.read(base / 'protocol/control_profiles.json')
+        judgment_cases = [c for c in inst if profiles[c]['stratum'] == 'judgment_dominant']
         sens = {}
 
         def block(rows_):

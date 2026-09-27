@@ -58,16 +58,18 @@ The document-evidence parser (`code/extensions/document_evidence/process_outputs
 | Path | What it is | Runnable here? |
 |---|---|---|
 | [frozen_2026-09-15/](frozen_2026-09-15/) | The code frozen on September 15, 2026. The files are byte-identical; their hashes are in the freeze record. It includes `experiment.py` (parser, checks, import, score lock), `analyze.py` (primary metrics), `scoring.py`, `timed_review.py`, `reviewer_packets.py` and `test_experiment.py`. Its own [README](frozen_2026-09-15/README.md) was written for the original working folder and is kept as provenance. | You can import the functions, as `try_checks.py` does. The commands that call `assert_frozen()` need the 4 withheld private files, so they stop. |
-| [supplement/analyze_supplement.py](supplement/analyze_supplement.py) | Post-freeze analysis S1–S16 (addendum D1–D24). It reuses the frozen `metrics()`. | Needs private keys and per-answer scores |
+| [rerun/benchmark.py](rerun/benchmark.py) | Runs the frozen benchmark on any model: collect (OpenRouter or by hand), apply the frozen checks, prepare scoring sheets from the answer keys, and report with the paper's definitions beside the published results. Guide and verification record: [../docs/rerun.md](../docs/rerun.md) | Yes. Only `collect` costs money, with your own key |
+| [supplement/analyze_supplement.py](supplement/analyze_supplement.py) | Post-freeze analysis S1–S18 (addendum D1–D24; S17 restates the frozen sensitivities over every scored answer, S18 adds the case-paired model contrast). It reuses the frozen `metrics()`. | Needs private keys and per-answer scores |
 | [supplement/check_scoring_forms.py](supplement/check_scoring_forms.py), [supplement/sync_scoring_forms.py](supplement/sync_scoring_forms.py) | Checks the scoring forms and copies them into the score file | Needs the scoring forms |
 | [supplement/reviewer_agreement.py](supplement/reviewer_agreement.py) | Compares reviewer returns with the locked scores (D25) | Needs the reviewer returns |
 | [supplement/extension_controls.py](supplement/extension_controls.py), [supplement/prepare_extension_scoring.py](supplement/prepare_extension_scoring.py) | Claude extension: applies the checks and prepares masked forms (D26) | Needs private imports |
+| [supplement/prepare_claude_judge_remaining.py](supplement/prepare_claude_judge_remaining.py) | Prepares judge prompts for the 48 Claude answers not yet judged (K145-K192), after proving it rebuilds the 48 prompts already sent byte for byte | Needs the private answer and identity files |
 | [supplement/ai_judge.py](supplement/ai_judge.py) | AI-judge API runner (OpenRouter) and the `--agree` computation (D29, D30) | The runner needs your own API key. `--agree` needs the private judge-to-answer map |
 | [supplement/export_public_tables.py](supplement/export_public_tables.py) | Writes the aggregate CSV files in `results/aggregate/` from the private analysis outputs | Documents the derivation; needs the private outputs |
 | [supplement/public_workbook_copy.py](supplement/public_workbook_copy.py) | Makes the public copy of the analysis workbook, with the timing-item IDs withheld | Needs the researcher's workbook |
 | [extensions/ai_judge/process_outputs.py](extensions/ai_judge/process_outputs.py) | Validates and parses judge replies (used for both judge sets) | Yes |
 | [extensions/document_evidence/run_api.py](extensions/document_evidence/run_api.py), [extensions/document_evidence/process_outputs.py](extensions/document_evidence/process_outputs.py) | Document-evidence runner and parser (D31) | The runner needs an API key and the full texts |
-| [tests/](tests/) | `test_supplement.py` (12 synthetic tests) and `test_ai_judge_parser.py` (12 tests) | Yes |
+| [tests/](tests/) | Synthetic tests for the supplementary analysis, the AI-judge parser, the reviewer readers, the scoring tools, the revised checks and the rerun pipeline | Yes |
 | [verify_hashes.py](verify_hashes.py), [try_checks.py](try_checks.py) | Integrity check and a checks demonstration, added for this release | Yes |
 
 ### Running the frozen code in its original layout

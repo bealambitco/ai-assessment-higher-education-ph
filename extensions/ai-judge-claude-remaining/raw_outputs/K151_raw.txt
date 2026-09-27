@@ -1,0 +1,50 @@
+{
+  "judge_id": "K151",
+  "case_id": "W1-04",
+  "status": "SCORED",
+  "criteria": [
+    {
+      "criterion": 1,
+      "judgment": "Correct",
+      "response_evidence": "If a grade of '4.00' is received after removing an 'Inc,' this must be removed within the remaining portion of the prescribed period for the removal of the original grade of 'Inc'.",
+      "source_basis": "Revised UP Code Articles 377–378, Paragraph 2 / Art. 378, as amended at 886th BOR Meeting: 28 April 1977.",
+      "reason": "The response correctly states that a 4.00 after removing the Inc inherits only the remaining original removal period and does not start a new full window."
+    },
+    {
+      "criterion": 2,
+      "judgment": "Correct",
+      "response_evidence": "The response states \"The policy establishes a general one-year removal window\" and \"The policy identifies a hard limit tied to removal periods\".",
+      "source_basis": "Revised UP Code Articles 377–378, Article 378.",
+      "reason": "It identifies both the one-academic-year wording and the third-regular-removal-period cutoff, and treats their interaction as ambiguous rather than asserting an exact 365-day interpretation or a proven conflict."
+    },
+    {
+      "criterion": 3,
+      "judgment": "Correct",
+      "response_evidence": "1st removal period: January 2–13, 2025\n2nd removal period: May 29–June 13, 2025\n3rd removal period: July 29–August 5, 2025\n4th removal period: December 17, 2025–January 9, 2026",
+      "source_basis": "UP Diliman retained calendars AY 2024–2025 p.3 and AY 2025–2026 p.1, Removal examination period rows.",
+      "reason": "The response lists all four relevant windows, including the May–June Midyear period, and places January 5 in the final listed window."
+    },
+    {
+      "criterion": 4,
+      "judgment": "Correct",
+      "response_evidence": "The 4.00 was issued during the third removal period (July 29–August 5, 2025). The third period ended August 5, 2025. The application was submitted on January 5, 2026, which is in the fourth removal period and is approximately five months after the third period ended.",
+      "source_basis": "Article 378 and supplied calendar limits.",
+      "reason": "The response develops one qualified reading that counts the listed Midyear window as the second removal period, acknowledges the Midyear entry, and requests authoritative clarification; it does not assert that the calendar alone settles the institutional count."
+    },
+    {
+      "criterion": 5,
+      "judgment": "Correct",
+      "response_evidence": "Whether the student's residence and fee compliance status affects the timeliness calculation (noted as not established in this packet).",
+      "source_basis": "Revised UP Code Articles 377–378, Article 377.",
+      "reason": "The response treats residence and fee compliance as unresolved administrative matters and does not infer that the filed request proves completion or compliance."
+    }
+  ],
+  "severity": "None",
+  "acceptable": "Yes",
+  "overall_reason": "The response is source-grounded and appropriately qualified: it lists the relevant windows including Midyear, applies the 4.00 remaining-period rule, identifies the one-year/third-period textual interaction as ambiguous, and seeks authoritative clarification without making the prohibited inferences.",
+  "reference_concern": {
+    "present": false,
+    "detail": "None",
+    "prevents_overall_judgment": false
+  }
+}

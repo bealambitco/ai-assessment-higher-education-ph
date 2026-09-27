@@ -1,0 +1,23 @@
+{
+  "record": "Completion of scoring for the 96 primary answers",
+  "written_at": "2026-09-26T17:16:57+00:00",
+  "first_stage": {
+    "answers": 48,
+    "file": "scoring/researcher_scores.json (21_EXPERIMENT_EXECUTION_PACKAGE, private)",
+    "sha256": "634e7f9fec2ad8a1c0149a93e4e356fd337003a4ae702d2cfa58837fe0b748cf",
+    "lock_sha256_recorded": "634e7f9fec2ad8a1c0149a93e4e356fd337003a4ae702d2cfa58837fe0b748cf",
+    "locked_at": "2026-09-18T05:09:57.931516+00:00"
+  },
+  "second_stage": {
+    "answers_scored": 48,
+    "answers_in_queue": 48,
+    "cannot_judge": 0,
+    "first_judgment": "2026-09-21T11:18:31+08:00",
+    "last_judgment": "2026-09-27T00:52:40+08:00",
+    "order_signature": "80fb0adfeb12aff3e8f7bd1405a3784691e3d0343e0a74069e1861118d7a7b26",
+    "file": "30_ROUND2_EXTENSION/scores/extension_scores.json (private)",
+    "sha256": "05f7bb848292d2a35ab549aa6c309549199724ccc696e15e2ecb5fcaaa0af220",
+    "judgments_revised_within_sitting": 6
+  },
+  "note": "The score files are private because they carry masked identifiers. These hashes fix their content as of completion: any later change to a judgment would change the hash. The Claude answers in the same file (parts C and D) remain unscored by a person and are outside this record."
+}

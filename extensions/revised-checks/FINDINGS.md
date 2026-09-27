@@ -22,8 +22,9 @@ the comparison is like for like.
 
 ## Effect on the answers with human scores
 
-Sixty answers have now been read, including every answer the checks withheld
-([withheld-answers](../withheld-answers/README.md)). The table below is over those sixty.
+The table below was written when sixty answers had been read, including every answer the checks withheld
+([withheld-answers](../withheld-answers/README.md)). The same reading over all 96 primary answers follows at
+the end of this file.
 
 | Rules | Acceptable answers | Withheld under v1 | Withheld under v2 | Released by the new rules | Withheld by the new rules |
 |---|---|---|---|---|---|
@@ -82,3 +83,29 @@ every answer the checks withheld in the primary comparison has now been read.
 * The rules were written after the author had seen the v1 results. Each rule follows the recommendation
   published in Section 6.3 on September 18, before this arm existed, and the hashes above fix what was
   claimed before the data was touched, but the risk of hindsight cannot be removed by assertion.
+
+## Update, 27 September 2026: the same reading over all 96 primary answers
+
+Every primary answer now has a human score. The decisions below are the frozen rerun's own per-answer output,
+unchanged; only the outcome classes are newer. Computed by `revised_checks_effect()` in
+`code/extensions/review/analyze_scoring.py` and published in
+[../withheld-answers/scoring_results.json](../withheld-answers/scoring_results.json).
+
+| Rules | Acceptable answers | Withheld under v1 | Withheld under the new rules | Released by the new rules | Withheld by the new rules |
+|---|---|---|---|---|---|
+| v2 | 94 | 16 | 14 | 2 | 0 |
+| v2b | 94 | 16 | 17 | 2 | 3 |
+
+| Rules | Serious primary answers | Withheld under v1 | Withheld under the new rules | Confirmed Claude errors | Withheld under v1 | Withheld under the new rules |
+|---|---|---|---|---|---|---|
+| v2 | 2 | 0 | 0 | 2 | 0 | 2 |
+| v2b | 2 | 0 | 0 | 2 | 0 | 2 |
+
+**v2 still meets the pre-specified reading**: it recovers two acceptable answers, newly contains both confirmed
+Claude errors and withholds no acceptable answer that v1 released. **v2b no longer does**: over all 96 answers it
+withholds three acceptable answers that v1 released (one Astra answer on W2-02 and two Luna answers, on W1-04
+and W2-01), all through prose extraction. The variant was reported separately from the start, and this is
+the cost the section above said a wider sample would show.
+
+Neither version withholds either serious primary answer. Both are omissions of a provision (case W1-08), which
+no check, frozen or revised, examines.

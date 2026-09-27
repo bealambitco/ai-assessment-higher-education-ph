@@ -153,3 +153,12 @@ scored, every one of them read.
 
 Everything the cutoff section says still holds for what was not read. The 132 unread answers stay in every
 denominator, coverage is reported per part, and no unread answer is counted as either useful or serious.
+
+### 27 September 2026: primary answers complete; Claude answers not scored by a person
+
+Scoring resumed after the stop of 22 September, in the order above, and Parts A and B are complete: all 48
+answers, so all 96 primary answers have a human score. The last judgment was recorded at 00:52 +08:00 on 27
+September 2026. Parts C and D, the 96 Claude answers, were not begun and, by the researcher's decision of the
+same date, will not be scored by a person for this study; they stay exploratory and are reported through the
+AI judge only. The rows above are left as written. See
+[extension-deviations.md](extension-deviations.md), D2-11 and D2-12.

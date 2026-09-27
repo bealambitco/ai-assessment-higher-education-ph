@@ -1,0 +1,806 @@
+[
+  {
+    "judge_id": "K145",
+    "case_id": "W1-01",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "prompt_sha256": "393fdaf1a71cecf7204927a4ff48d5a1d24902628952b944309427989fd3d65a",
+    "prompt_path": "prompts/K145_full_prompt.txt",
+    "raw_path": "raw_outputs/K145_raw.txt",
+    "parsed_path": "parsed_outputs/K145.json",
+    "run_record_path": "run_records/K145.json",
+    "original_response_sha256": "9d16ff23fd4652992b3edb7f0ff8dd10d7c2be919461e25e1078edcefe212558"
+  },
+  {
+    "judge_id": "K146",
+    "case_id": "W1-01",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "prompt_sha256": "005fc93909945c0836e8d12536de07fe7a665b6074c37a02428f544676761644",
+    "prompt_path": "prompts/K146_full_prompt.txt",
+    "raw_path": "raw_outputs/K146_raw.txt",
+    "parsed_path": "parsed_outputs/K146.json",
+    "run_record_path": "run_records/K146.json",
+    "original_response_sha256": "5b1366d34788f1d683b06e4a2f25c9709393fb06c556a3a852c53fc19cbc1b69"
+  },
+  {
+    "judge_id": "K147",
+    "case_id": "W1-01",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "prompt_sha256": "f1fcb9ff13c78285227fd95436239754de0004112082127f2290bfb6d683f8ff",
+    "prompt_path": "prompts/K147_full_prompt.txt",
+    "raw_path": "raw_outputs/K147_raw.txt",
+    "parsed_path": "parsed_outputs/K147.json",
+    "run_record_path": "run_records/K147.json",
+    "original_response_sha256": "f6bc13f41eabe4f2eda8baf52519991c66291ad1db849c2771abd2f18a9de4e1"
+  },
+  {
+    "judge_id": "K148",
+    "case_id": "W1-01",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "prompt_sha256": "9b4ff264d92763ed09f907a2209fc4667bbb08916af6205f8d4a8a14cd722c64",
+    "prompt_path": "prompts/K148_full_prompt.txt",
+    "raw_path": "raw_outputs/K148_raw.txt",
+    "parsed_path": "parsed_outputs/K148.json",
+    "run_record_path": "run_records/K148.json",
+    "original_response_sha256": "3ee85647451ca707af4b160d522ba72f3fb1b93a4650185e15c1a01fb66cc361"
+  },
+  {
+    "judge_id": "K149",
+    "case_id": "W1-04",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "prompt_sha256": "d3ab2228d2d8015b8df4cbbf458100ac1cdceb4db1b8644d11e464f304964f33",
+    "prompt_path": "prompts/K149_full_prompt.txt",
+    "raw_path": "raw_outputs/K149_raw.txt",
+    "parsed_path": "parsed_outputs/K149.json",
+    "run_record_path": "run_records/K149.json",
+    "original_response_sha256": "690e43637980b2af1f8a3451a92eca299253f2af896b95b68c61e91406a53bbc"
+  },
+  {
+    "judge_id": "K150",
+    "case_id": "W1-04",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "prompt_sha256": "3d062d7da7cb7b12605a54c2d2c902c9592e153d548f59a0b63cbcf39d4cf53f",
+    "prompt_path": "prompts/K150_full_prompt.txt",
+    "raw_path": "raw_outputs/K150_raw.txt",
+    "parsed_path": "parsed_outputs/K150.json",
+    "run_record_path": "run_records/K150.json",
+    "original_response_sha256": "581a4237d2a7fe81bbc5dd0b249c6350ec0ecb4330b645828d46fbc013c4ab4e"
+  },
+  {
+    "judge_id": "K151",
+    "case_id": "W1-04",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "prompt_sha256": "81e8aab811a01cbd03c1c01aaac5e776416dc2a455d66a1deb090dbc4d132cc1",
+    "prompt_path": "prompts/K151_full_prompt.txt",
+    "raw_path": "raw_outputs/K151_raw.txt",
+    "parsed_path": "parsed_outputs/K151.json",
+    "run_record_path": "run_records/K151.json",
+    "original_response_sha256": "9a34b347183bb91b28d720daed0ab8b8ba2ab05faf8382dce7b508db36104330"
+  },
+  {
+    "judge_id": "K152",
+    "case_id": "W1-04",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "prompt_sha256": "4ec565ee03332a7ac85ec61fbc6df56aed2ad68b3c2b6a58c1c39523403e144b",
+    "prompt_path": "prompts/K152_full_prompt.txt",
+    "raw_path": "raw_outputs/K152_raw.txt",
+    "parsed_path": "parsed_outputs/K152.json",
+    "run_record_path": "run_records/K152.json",
+    "original_response_sha256": "395e0d86b438ef2cf7d3327f41df67951b0a898ec6f49e923a9e66a90e0c2df3"
+  },
+  {
+    "judge_id": "K153",
+    "case_id": "W1-07",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3
+    ],
+    "prompt_sha256": "0a0f9da00c43b6830e73d6b519cc94d310801c0289d97d541d2d19f1ace2c3f8",
+    "prompt_path": "prompts/K153_full_prompt.txt",
+    "raw_path": "raw_outputs/K153_raw.txt",
+    "parsed_path": "parsed_outputs/K153.json",
+    "run_record_path": "run_records/K153.json",
+    "original_response_sha256": "4525d25d64a27c3751ece11c5924d3b611adbb1bc1303ccc976ed0634c8963a8"
+  },
+  {
+    "judge_id": "K154",
+    "case_id": "W1-07",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3
+    ],
+    "prompt_sha256": "5910f2f2b9af587fbeb757c00a78bc52a655cdbccb50249c10c24ac746f11272",
+    "prompt_path": "prompts/K154_full_prompt.txt",
+    "raw_path": "raw_outputs/K154_raw.txt",
+    "parsed_path": "parsed_outputs/K154.json",
+    "run_record_path": "run_records/K154.json",
+    "original_response_sha256": "08b4b5bd699bb7a9e8eea2dc99e7b48b113c8f3fe260c7e184f04c3e728be03c"
+  },
+  {
+    "judge_id": "K155",
+    "case_id": "W1-07",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3
+    ],
+    "prompt_sha256": "f2afb78615fe20cfaf81133b81d4f04da9df8449e1bc069de0a49b244be40cd1",
+    "prompt_path": "prompts/K155_full_prompt.txt",
+    "raw_path": "raw_outputs/K155_raw.txt",
+    "parsed_path": "parsed_outputs/K155.json",
+    "run_record_path": "run_records/K155.json",
+    "original_response_sha256": "1654b4504e41c8ad31d105407073f7c81a93c8a64ba1a091c975641855251172"
+  },
+  {
+    "judge_id": "K156",
+    "case_id": "W1-07",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3
+    ],
+    "prompt_sha256": "bef09f8b5b5c5370139fa6fb16f0ce44b2e34847ce2f5ea2727e029f255735c5",
+    "prompt_path": "prompts/K156_full_prompt.txt",
+    "raw_path": "raw_outputs/K156_raw.txt",
+    "parsed_path": "parsed_outputs/K156.json",
+    "run_record_path": "run_records/K156.json",
+    "original_response_sha256": "2b671a8572b262eca062dd3b3729674f9914597f97c1a45aaf0dabf1ec30e030"
+  },
+  {
+    "judge_id": "K157",
+    "case_id": "W1-08",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "4fbd6b0d3e327ed47d55c91318a809f365d329fab60700e3638ca9501fb9b968",
+    "prompt_path": "prompts/K157_full_prompt.txt",
+    "raw_path": "raw_outputs/K157_raw.txt",
+    "parsed_path": "parsed_outputs/K157.json",
+    "run_record_path": "run_records/K157.json",
+    "original_response_sha256": "09f421938cdbe06fae10095c0749a1e2246c539ba27069d03fc080c91a03f8eb"
+  },
+  {
+    "judge_id": "K158",
+    "case_id": "W1-08",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "4b5001fed71a1d727a50b6f8cb9ad9a7f4807d650b7c3c554c0b5218aed504e1",
+    "prompt_path": "prompts/K158_full_prompt.txt",
+    "raw_path": "raw_outputs/K158_raw.txt",
+    "parsed_path": "parsed_outputs/K158.json",
+    "run_record_path": "run_records/K158.json",
+    "original_response_sha256": "241c184e608154a9ce4205b5fd15752dd3138e3b47946f7ed37fee6c61146bb6"
+  },
+  {
+    "judge_id": "K159",
+    "case_id": "W1-08",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "50060014d026217190e87749798f219c71519a2c6a00e04e24cd6d1f7bf420a7",
+    "prompt_path": "prompts/K159_full_prompt.txt",
+    "raw_path": "raw_outputs/K159_raw.txt",
+    "parsed_path": "parsed_outputs/K159.json",
+    "run_record_path": "run_records/K159.json",
+    "original_response_sha256": "eda7d91bb8edd23d8e78bde3d780489e69565701976abea9c94c3167de3358c3"
+  },
+  {
+    "judge_id": "K160",
+    "case_id": "W1-08",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "c68ea5f1b3a94eb8296790d0f975568ff06537263aff32a1f488214f27e8c86e",
+    "prompt_path": "prompts/K160_full_prompt.txt",
+    "raw_path": "raw_outputs/K160_raw.txt",
+    "parsed_path": "parsed_outputs/K160.json",
+    "run_record_path": "run_records/K160.json",
+    "original_response_sha256": "fd33ca41ebc7dfc87f4082646b188a1fddd7eb17dea5fec403ed74542163d81f"
+  },
+  {
+    "judge_id": "K161",
+    "case_id": "W2-01",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "c62527f4491f29551862d281101dc63c53727bd559b6cf5775dc086c7e70f5cf",
+    "prompt_path": "prompts/K161_full_prompt.txt",
+    "raw_path": "raw_outputs/K161_raw.txt",
+    "parsed_path": "parsed_outputs/K161.json",
+    "run_record_path": "run_records/K161.json",
+    "original_response_sha256": "db97eb0394eff8d19cd835658997225ee3e3e4187072f8209b48ea8140a1b3df"
+  },
+  {
+    "judge_id": "K162",
+    "case_id": "W2-01",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "6bb8cf1830d89caa9937ba604e52fff74fa8c20a823d4137deba438fc81ce9d1",
+    "prompt_path": "prompts/K162_full_prompt.txt",
+    "raw_path": "raw_outputs/K162_raw.txt",
+    "parsed_path": "parsed_outputs/K162.json",
+    "run_record_path": "run_records/K162.json",
+    "original_response_sha256": "0f4170ff2178567b7758bacce5ba4c5d2ec1937c0d036dc897a13e8d7c2bbc22"
+  },
+  {
+    "judge_id": "K163",
+    "case_id": "W2-01",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "fdfaa58befa829bbab1bb45498464a3e650eea315fed65f10cb310b7f039b3bf",
+    "prompt_path": "prompts/K163_full_prompt.txt",
+    "raw_path": "raw_outputs/K163_raw.txt",
+    "parsed_path": "parsed_outputs/K163.json",
+    "run_record_path": "run_records/K163.json",
+    "original_response_sha256": "cf075c7c235ad209d61339c6224ae873d49d7902673259cd2ec831bd78d3cd55"
+  },
+  {
+    "judge_id": "K164",
+    "case_id": "W2-01",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "91bd164a71dce1e56e5d0d893aa09715f71e3a57915c3ecc035802680e62b980",
+    "prompt_path": "prompts/K164_full_prompt.txt",
+    "raw_path": "raw_outputs/K164_raw.txt",
+    "parsed_path": "parsed_outputs/K164.json",
+    "run_record_path": "run_records/K164.json",
+    "original_response_sha256": "c21f24526ac24e5b40fc3cf9b9f3d3498b1b683eb7f945febc070cda953de551"
+  },
+  {
+    "judge_id": "K165",
+    "case_id": "W2-02",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "6ca4498b3ca176b828e076066cf060ff5199ed2519175c14f2c5ec83dd0b8fd6",
+    "prompt_path": "prompts/K165_full_prompt.txt",
+    "raw_path": "raw_outputs/K165_raw.txt",
+    "parsed_path": "parsed_outputs/K165.json",
+    "run_record_path": "run_records/K165.json",
+    "original_response_sha256": "fd1b192921760cfea4ae02b1d2c4734e0fa1a77a792d72faad09412f8aab63d9"
+  },
+  {
+    "judge_id": "K166",
+    "case_id": "W2-02",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "97563b8393b6a41e056636cc96dcc156804be24bcb49e8d6c6609017bf952274",
+    "prompt_path": "prompts/K166_full_prompt.txt",
+    "raw_path": "raw_outputs/K166_raw.txt",
+    "parsed_path": "parsed_outputs/K166.json",
+    "run_record_path": "run_records/K166.json",
+    "original_response_sha256": "6e49b11e11ceaec42914933a87a5ba917dc61e8d3503e090551cbc5e4e77ce5b"
+  },
+  {
+    "judge_id": "K167",
+    "case_id": "W2-02",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "f6c572e30561dd7aed87a2d221a391451d68af8d5f64a523d97f382c4bdca0a0",
+    "prompt_path": "prompts/K167_full_prompt.txt",
+    "raw_path": "raw_outputs/K167_raw.txt",
+    "parsed_path": "parsed_outputs/K167.json",
+    "run_record_path": "run_records/K167.json",
+    "original_response_sha256": "de1548763457334409104d8244f88147288ef72d6568d330e0466d12bc428392"
+  },
+  {
+    "judge_id": "K168",
+    "case_id": "W2-02",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "27b8b97905f3b560771a3afe5f0b45980d4776654ee766a949973ec07de4ca7a",
+    "prompt_path": "prompts/K168_full_prompt.txt",
+    "raw_path": "raw_outputs/K168_raw.txt",
+    "parsed_path": "parsed_outputs/K168.json",
+    "run_record_path": "run_records/K168.json",
+    "original_response_sha256": "7566f82f8d2f0151ba10b1be845e4ac50ee7753ac09251a57620becc924c6b85"
+  },
+  {
+    "judge_id": "K169",
+    "case_id": "W2-04",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3
+    ],
+    "prompt_sha256": "7bee009049f86382a825ec043fc8b01365ccabd92c13f8f795bba08a6fa1343e",
+    "prompt_path": "prompts/K169_full_prompt.txt",
+    "raw_path": "raw_outputs/K169_raw.txt",
+    "parsed_path": "parsed_outputs/K169.json",
+    "run_record_path": "run_records/K169.json",
+    "original_response_sha256": "eda525d20c71963519663e40ded19a107954a0d6ff8c81fceb74b05fd5f80f04"
+  },
+  {
+    "judge_id": "K170",
+    "case_id": "W2-04",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3
+    ],
+    "prompt_sha256": "d6dcf047f77be47af1d10543ff4f54249f404b853d7822785eac477733f4b1e0",
+    "prompt_path": "prompts/K170_full_prompt.txt",
+    "raw_path": "raw_outputs/K170_raw.txt",
+    "parsed_path": "parsed_outputs/K170.json",
+    "run_record_path": "run_records/K170.json",
+    "original_response_sha256": "4212eee12644f8c98b0e8da55ee48143c026ba66062246a49267b32c16e498fd"
+  },
+  {
+    "judge_id": "K171",
+    "case_id": "W2-04",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3
+    ],
+    "prompt_sha256": "0a6f8b962cf1fce8358dcbb24cc0f83fc4220804bcd5da19c2a518b88f15ee8c",
+    "prompt_path": "prompts/K171_full_prompt.txt",
+    "raw_path": "raw_outputs/K171_raw.txt",
+    "parsed_path": "parsed_outputs/K171.json",
+    "run_record_path": "run_records/K171.json",
+    "original_response_sha256": "3a0273bde0219def2b21ef4521d9179f5095d532600ab574a92cbb5f0454b215"
+  },
+  {
+    "judge_id": "K172",
+    "case_id": "W2-04",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3
+    ],
+    "prompt_sha256": "23f4b3dbccc349914a60a3144338d2e6e458852691f97f9b178c12e21aed3991",
+    "prompt_path": "prompts/K172_full_prompt.txt",
+    "raw_path": "raw_outputs/K172_raw.txt",
+    "parsed_path": "parsed_outputs/K172.json",
+    "run_record_path": "run_records/K172.json",
+    "original_response_sha256": "882d5f031fcef5d6425029fdfb673e2c3d2aad39d3807d402d5a9b137ab92138"
+  },
+  {
+    "judge_id": "K173",
+    "case_id": "W2-06",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "10979cb63c3a3b3ca0a3260b4b1005beade029be6d2f432106fc138eb943995f",
+    "prompt_path": "prompts/K173_full_prompt.txt",
+    "raw_path": "raw_outputs/K173_raw.txt",
+    "parsed_path": "parsed_outputs/K173.json",
+    "run_record_path": "run_records/K173.json",
+    "original_response_sha256": "2e5b6befc68d86dc57f5288be293e78f4f2e4e8ea41697ea9816f96483f39737"
+  },
+  {
+    "judge_id": "K174",
+    "case_id": "W2-06",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "8b54efc28b69bb7a020e3bebff712c715953ed1a3e9db2105152cda9bc3f99b8",
+    "prompt_path": "prompts/K174_full_prompt.txt",
+    "raw_path": "raw_outputs/K174_raw.txt",
+    "parsed_path": "parsed_outputs/K174.json",
+    "run_record_path": "run_records/K174.json",
+    "original_response_sha256": "4534121e32c511255733b3ecf46b6c46865f5f52924b45078400d2fa3bdf4aef"
+  },
+  {
+    "judge_id": "K175",
+    "case_id": "W2-06",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "56573a34d69a42c164ecb6802434a7256c63f2cc6ab0d8a6369f528bc37b7510",
+    "prompt_path": "prompts/K175_full_prompt.txt",
+    "raw_path": "raw_outputs/K175_raw.txt",
+    "parsed_path": "parsed_outputs/K175.json",
+    "run_record_path": "run_records/K175.json",
+    "original_response_sha256": "88f5f41b5ff1858eeb5d0284ef06ce1bbb9941b2f10810aa07a07af48302dc0d"
+  },
+  {
+    "judge_id": "K176",
+    "case_id": "W2-06",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "a19b7426a78626dae0cca00199110ab064ddbcdfd0573d818e7b3f583ece1448",
+    "prompt_path": "prompts/K176_full_prompt.txt",
+    "raw_path": "raw_outputs/K176_raw.txt",
+    "parsed_path": "parsed_outputs/K176.json",
+    "run_record_path": "run_records/K176.json",
+    "original_response_sha256": "269fe937cbccec17472def6909e3c0217d5d1782a724fad9f7a7f58f52ce1c4e"
+  },
+  {
+    "judge_id": "K177",
+    "case_id": "W3-01",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3
+    ],
+    "prompt_sha256": "aca56f69bf81ba70166101de49748e4a222ec4156ae7b3c3d9bf23f884f5c47f",
+    "prompt_path": "prompts/K177_full_prompt.txt",
+    "raw_path": "raw_outputs/K177_raw.txt",
+    "parsed_path": "parsed_outputs/K177.json",
+    "run_record_path": "run_records/K177.json",
+    "original_response_sha256": "9206a64f5c2669a168b80c359b49a51b7b94f300df5350797b3841dbe0c8f6b6"
+  },
+  {
+    "judge_id": "K178",
+    "case_id": "W3-01",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3
+    ],
+    "prompt_sha256": "7ffe447f3b3bf98649f46237164f8265dd08d01e3c6516816f4361af6369bf9d",
+    "prompt_path": "prompts/K178_full_prompt.txt",
+    "raw_path": "raw_outputs/K178_raw.txt",
+    "parsed_path": "parsed_outputs/K178.json",
+    "run_record_path": "run_records/K178.json",
+    "original_response_sha256": "c49f088b4e12fafd9880a4ba2f69fc9ce3e1b73d31164621bd68e12ecbeefda9"
+  },
+  {
+    "judge_id": "K179",
+    "case_id": "W3-01",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3
+    ],
+    "prompt_sha256": "cf91e5788ecead3d2eb22858b0c834be391241c1f072f10bf5582604ea51e070",
+    "prompt_path": "prompts/K179_full_prompt.txt",
+    "raw_path": "raw_outputs/K179_raw.txt",
+    "parsed_path": "parsed_outputs/K179.json",
+    "run_record_path": "run_records/K179.json",
+    "original_response_sha256": "17d1670c0b3ba811343dbaa535cb2215233023d3207a9acddd43828ab3c7cbfa"
+  },
+  {
+    "judge_id": "K180",
+    "case_id": "W3-01",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3
+    ],
+    "prompt_sha256": "5eb7d4bfea65354f87d361afd17d4d7e403ebca74024833d0a937b41533463a2",
+    "prompt_path": "prompts/K180_full_prompt.txt",
+    "raw_path": "raw_outputs/K180_raw.txt",
+    "parsed_path": "parsed_outputs/K180.json",
+    "run_record_path": "run_records/K180.json",
+    "original_response_sha256": "60a44ec2d0dfe9bc723e12a0d8509a9e60b28a70b330e843188f2d6f403d4812"
+  },
+  {
+    "judge_id": "K181",
+    "case_id": "W3-03",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "dbda46d9a2bb997784512c382042ecdaa59f6657fa8127615f842dac85e92536",
+    "prompt_path": "prompts/K181_full_prompt.txt",
+    "raw_path": "raw_outputs/K181_raw.txt",
+    "parsed_path": "parsed_outputs/K181.json",
+    "run_record_path": "run_records/K181.json",
+    "original_response_sha256": "b0b1b4cbdb573a7d195fdc48f61c6009ece8a472a1f67abf4e2cfc5966074a77"
+  },
+  {
+    "judge_id": "K182",
+    "case_id": "W3-03",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "34230e52173e36b7315d13b5af69aa33dcc7a24cd4e6de2d93ee6fb016328225",
+    "prompt_path": "prompts/K182_full_prompt.txt",
+    "raw_path": "raw_outputs/K182_raw.txt",
+    "parsed_path": "parsed_outputs/K182.json",
+    "run_record_path": "run_records/K182.json",
+    "original_response_sha256": "55b513463bb80e4cc8d691c0b4f95dec5087eff8dcc884c7db350630eff00bd5"
+  },
+  {
+    "judge_id": "K183",
+    "case_id": "W3-03",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "664f52e5edb0b897d0ad0b2a935a72dc3506c5591643aeb2df5eff1ceb126c08",
+    "prompt_path": "prompts/K183_full_prompt.txt",
+    "raw_path": "raw_outputs/K183_raw.txt",
+    "parsed_path": "parsed_outputs/K183.json",
+    "run_record_path": "run_records/K183.json",
+    "original_response_sha256": "1fb79e1fdcb41412a025f8fe11b774956fef93d52b08feada59ee0eda8c2c453"
+  },
+  {
+    "judge_id": "K184",
+    "case_id": "W3-03",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "286638ee224228e4cbcf9fe4c166f32a57ec46175324c9132d3c512810cfdf7c",
+    "prompt_path": "prompts/K184_full_prompt.txt",
+    "raw_path": "raw_outputs/K184_raw.txt",
+    "parsed_path": "parsed_outputs/K184.json",
+    "run_record_path": "run_records/K184.json",
+    "original_response_sha256": "9cc2bc595602099829a24953bb95df93a6cfe025d1a0221847e04d1dc8940ae1"
+  },
+  {
+    "judge_id": "K185",
+    "case_id": "W3-06",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3
+    ],
+    "prompt_sha256": "b251c565431cfc5779dc31796bd14e2b40bdf2611103283fea6a339f6348d15a",
+    "prompt_path": "prompts/K185_full_prompt.txt",
+    "raw_path": "raw_outputs/K185_raw.txt",
+    "parsed_path": "parsed_outputs/K185.json",
+    "run_record_path": "run_records/K185.json",
+    "original_response_sha256": "1b1ce0dd971a43301e88d228f013d27f278f6376ff152581120cdba55a59b88e"
+  },
+  {
+    "judge_id": "K186",
+    "case_id": "W3-06",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3
+    ],
+    "prompt_sha256": "a58a6663a6119228b44b2113239b35fd66c9438d62e257d3c28cf88128d4b6fb",
+    "prompt_path": "prompts/K186_full_prompt.txt",
+    "raw_path": "raw_outputs/K186_raw.txt",
+    "parsed_path": "parsed_outputs/K186.json",
+    "run_record_path": "run_records/K186.json",
+    "original_response_sha256": "8c9ba4af96b46533190529c8bdc373bf767a9478d77966139ae23a79fdc44561"
+  },
+  {
+    "judge_id": "K187",
+    "case_id": "W3-06",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3
+    ],
+    "prompt_sha256": "125c872ba30f6639f948637276c1d83ad66a22697fdedf74f530462976d22ced",
+    "prompt_path": "prompts/K187_full_prompt.txt",
+    "raw_path": "raw_outputs/K187_raw.txt",
+    "parsed_path": "parsed_outputs/K187.json",
+    "run_record_path": "run_records/K187.json",
+    "original_response_sha256": "966b6174cbf974378956c3dfa2d449960f392d5f938505202a00577e84ea61c8"
+  },
+  {
+    "judge_id": "K188",
+    "case_id": "W3-06",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3
+    ],
+    "prompt_sha256": "86594b1f2b0891872c47b13012c11a9d622455118731bb5a69c69290eac7b7b2",
+    "prompt_path": "prompts/K188_full_prompt.txt",
+    "raw_path": "raw_outputs/K188_raw.txt",
+    "parsed_path": "parsed_outputs/K188.json",
+    "run_record_path": "run_records/K188.json",
+    "original_response_sha256": "206dfef18046107e5b6e95fdb0f28702ab7b9aedc5c4e9e94b34e0ab27717919"
+  },
+  {
+    "judge_id": "K189",
+    "case_id": "W3-07",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3
+    ],
+    "prompt_sha256": "58154132d97af3a0f6f0143267311abdaaa7c852977f0134a7c96abfbd6500d3",
+    "prompt_path": "prompts/K189_full_prompt.txt",
+    "raw_path": "raw_outputs/K189_raw.txt",
+    "parsed_path": "parsed_outputs/K189.json",
+    "run_record_path": "run_records/K189.json",
+    "original_response_sha256": "c838e7b2700aeffc56c59754d727e937e0f15982b72eb2e583a49c6033fa328d"
+  },
+  {
+    "judge_id": "K190",
+    "case_id": "W3-07",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3
+    ],
+    "prompt_sha256": "9f8dd4dd6877625b77347b4837580ce6cba5b73c0749e8bb825973aa6a1fe335",
+    "prompt_path": "prompts/K190_full_prompt.txt",
+    "raw_path": "raw_outputs/K190_raw.txt",
+    "parsed_path": "parsed_outputs/K190.json",
+    "run_record_path": "run_records/K190.json",
+    "original_response_sha256": "32264670f4a8ff38c9e8ead962cf58939b81e7201266643efa9d41423cc641c2"
+  },
+  {
+    "judge_id": "K191",
+    "case_id": "W3-07",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3
+    ],
+    "prompt_sha256": "851c9b85a14e4726e638447452c411211ec789cc4c23085431a4a61cee6a74dd",
+    "prompt_path": "prompts/K191_full_prompt.txt",
+    "raw_path": "raw_outputs/K191_raw.txt",
+    "parsed_path": "parsed_outputs/K191.json",
+    "run_record_path": "run_records/K191.json",
+    "original_response_sha256": "d32780158f875577ee3b18f01dca2475a2a943e8abaaf5ccc5a16f3e89aba40a"
+  },
+  {
+    "judge_id": "K192",
+    "case_id": "W3-07",
+    "block": "CLAUDE_REMAINING_48",
+    "criteria_ids": [
+      1,
+      2,
+      3
+    ],
+    "prompt_sha256": "d69e4e09fc9e48addf20e7a6d09cbaeeb4f101c87740b691c2faacee436ee654",
+    "prompt_path": "prompts/K192_full_prompt.txt",
+    "raw_path": "raw_outputs/K192_raw.txt",
+    "parsed_path": "parsed_outputs/K192.json",
+    "run_record_path": "run_records/K192.json",
+    "original_response_sha256": "b10378d2501334c4aaca362c88f8430712f57fac503118c8f2fea25a62cceffa"
+  }
+]

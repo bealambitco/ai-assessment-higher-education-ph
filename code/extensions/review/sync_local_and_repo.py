@@ -57,9 +57,11 @@ MAP = {
     "extensions/revised-checks/changes_public.csv": "08_RESULTS_PUBLIC/revised_checks_changes.csv",
     "extensions/revised-checks/run-record.json": "08_RESULTS_PUBLIC/revised_checks_run_record.json",
     "extensions/withheld-answers/README.md": "02_SCORING/WITHHELD_ANSWERS_FINDINGS.md",
-    "extensions/withheld-answers/answers_scored.csv": "08_RESULTS_PUBLIC/answers_scored.csv",
     "extensions/withheld-answers/scoring_results.json": "08_RESULTS_PUBLIC/scoring_results.json",
     "extensions/withheld-answers/quotation_scope.json": "08_RESULTS_PUBLIC/quotation_scope.json",
+    "results/scoring-completion-record.json": "08_RESULTS_PUBLIC/scoring-completion-record.json",
+    "docs/rerun.md": "01_PROTOCOL/RERUN.md",
+    "code/rerun/benchmark.py": "09_CODE/benchmark.py",
 }
 CODE = ["revised_checks/checks.py", "revised_checks/rerun.py", "revised_checks/freeze.py",
         "collection/prepare_prompts.py", "collection/run_openrouter.py", "collection/parse_replies.py",
@@ -67,7 +69,7 @@ CODE = ["revised_checks/checks.py", "revised_checks/rerun.py", "revised_checks/f
         "review/key_review_packets.py", "review/key_review_intake.py", "review/sync_local_and_repo.py", "review/score_answers_web.py", "review/recompute_timing.py",
         "review/analyze_scoring.py", "revised_checks/quotation_scope.py"]
 TESTS = ["test_score_answers_web.py", "test_revised_checks.py", "test_score_answers.py", "test_timing_session.py",
-         "test_reviewer_flat_extract.py"]
+         "test_reviewer_flat_extract.py", "test_rerun_benchmark.py"]
 for name in CODE:
     MAP[f"code/extensions/{name}"] = f"09_CODE/{name.split('/')[-1]}"
 for name in TESTS:

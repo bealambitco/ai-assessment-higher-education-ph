@@ -38,6 +38,7 @@ The 88 public frozen files are byte-identical to the freeze of September 15, 202
 | `24_DOCUMENT_EVIDENCE_EXTENSION_PACKAGE` | `extensions/document-evidence/` (without `source_originals/`, full-text attachments or blank observation templates) |
 | `25_CLAUDE_MATCHED_SCORING_EXTENSION` | Not published (masked forms and identity key); aggregates are in `results/aggregate/claude_extension_ai_judge.csv` |
 | `26_CLAUDE_AI_JUDGE_EXTENSION` | `extensions/ai-judge-claude/` (without `private/`) |
+| `26b_CLAUDE_AI_JUDGE_REMAINING_48` | `extensions/ai-judge-claude-remaining/` (without `private/`) |
 
 ## Code copies and portability edits
 
