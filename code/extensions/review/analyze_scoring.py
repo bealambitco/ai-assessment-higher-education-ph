@@ -15,7 +15,7 @@ Answers still unread keep their unscored status and stay in every denominator.
       --checks "<extension package>/analysis/checks_v2_per_answer.csv" \
       --timing "<21_...>/analysis/supplement/supplement_results.json" \
       --out-private "<extension package>/analysis" \
-      --out-public  "<repo>/extensions/answer-scoring"
+      --out-public  "<repo>/extensions/withheld-answers"
 
 Private output carries the masked identifiers; public output never does.
 """
@@ -185,9 +185,14 @@ def repetition_consistency(rows):
     return out
 
 
-def baselines(rows):
-    """The three comparison policies, on the same answers and the same denominators."""
-    judgment_cases = sorted({r["case_id"] for r in rows if r["case_id"].startswith(("W1", "W2"))})
+def baselines(rows, repo):
+    """The three comparison policies, on the same answers and the same denominators.
+
+    "Route every judgment case" uses the frozen stratum in the control profiles (19 judgment-dominant cases),
+    exactly as the frozen analyze.py does.
+    """
+    profiles = json.loads((Path(repo) / "benchmark/controls/control_profiles.json").read_text())
+    judgment_cases = sorted(c for c, v in profiles.items() if v["stratum"] == "judgment_dominant")
     out = {}
     for m in MODELS:
         answers = [r for r in rows if r["model"] == m and r["pathway"] == "direct"]
@@ -200,7 +205,39 @@ def baselines(rows):
         out[m] = {"withhold_everything": withhold_all, "block_format_failures_only": format_only,
                   "route_all_judgment_cases": route_judgment, "answers": len(answers)}
     out["note"] = ("No answer failed the format check, so blocking format failures only is identical to direct "
-                   "release. Judgment cases are the W1 and W2 groups.")
+                   "release. Judgment cases are the 19 judgment-dominant cases of the frozen control profiles.")
+    return out
+
+
+def revised_checks_effect(rows, checks_by_run, confirmed_path):
+    """The pre-specified reading of the revised checks (extensions/revised-checks/SPECIFICATION.md), restated
+    over every answer now scored. The decisions are the frozen rerun's own per-answer output, read as written;
+    only the human judgments are newer. Claude answers confirmed wrong by hand keep their own class."""
+    confirmed = set(json.loads(Path(confirmed_path).read_text())["run_ids"]) if confirmed_path else set()
+    direct = {r["run_id"]: r for r in rows if r["pathway"] == "direct"}
+    out = {}
+    for rules in ("v2", "v2b"):
+        tally = {}
+        for run_id, chk in checks_by_run.items():
+            if run_id in confirmed:
+                cls = "confirmed_error"
+            elif run_id in direct and direct[run_id].get("acceptable") is not None:
+                cls = "serious" if direct[run_id]["severity"] in SERIOUS else "acceptable"
+            else:
+                cls = "unscored"
+            t = tally.setdefault(cls, {"answers": 0, "withheld_v1": 0, "withheld_new": 0,
+                                       "released_by_new_rules": 0, "withheld_by_new_rules": 0})
+            w1, wn = chk["withheld_v1"] == "True", chk[f"withheld_{rules}"] == "True"
+            t["answers"] += 1; t["withheld_v1"] += w1; t["withheld_new"] += wn
+            t["released_by_new_rules"] += w1 and not wn; t["withheld_by_new_rules"] += wn and not w1
+        acc, err = tally.get("acceptable", {}), tally.get("confirmed_error", {})
+        verdict = ("improvement on this evidence"
+                   if acc.get("released_by_new_rules", 0) >= 1 and err.get("withheld_by_new_rules", 0) >= 1
+                   and acc.get("withheld_by_new_rules", 0) == 0 else "not an improvement on this evidence")
+        out[rules] = {"by_outcome": tally, "pre_specified_reading": verdict}
+    out["note"] = ("Decisions from the frozen rerun (code/extensions/revised_checks/rerun.py); outcome classes from "
+                   "every answer scored. The pre-specified reading requires at least one acceptable answer "
+                   "recovered, at least one confirmed error newly contained and no acceptable answer newly withheld.")
     return out
 
 
@@ -290,7 +327,9 @@ def main():
     res = {
         "label": "Answer scoring, extension round; definitions, denominators and bootstrap seed from the "
                  "study's supplementary analysis",
-        "scoring_stopped_at": score_file.get("locked_at") or "not locked",
+        "score_file_locked_at": score_file.get("locked_at") or "not locked",
+        "last_judgment_recorded": max((r["scored_at"] for r in score_file["records"]
+                                       if r["status"] == "SCORED" and r.get("scored_at")), default=None),
         "answers_read_in_extension": len(ext),
         "coverage": coverage(rows, ext),
         "conditions": conds,
@@ -307,7 +346,9 @@ def main():
         "criterion_correctness": criterion_correctness(rows),
         "repetition_consistency": repetition_consistency(rows),
         "checks_by_outcome": A.checks_table(rows),
-        "baselines": baselines(rows),
+        "baselines": baselines(rows, a.repo),
+        "revised_checks_effect": revised_checks_effect(
+            rows, checks_by_run, Path(a.repo) / "extensions/revised-checks/confirmed-errors.json"),
         "reading_effort": effort(ext),
         "timing_recomputed": timing_recomputed(supp),
         "failure_classes_used": sorted({f for e in ext.values() for f in e["failure_classes"]}),
@@ -338,10 +379,12 @@ def main():
     pub = Path(a.out_public).expanduser(); pub.mkdir(parents=True, exist_ok=True)
     (priv / "scoring_results.json").write_text(json.dumps(res, indent=2) + "\n")
     rowsp = public_rows(rows, ext)
-    for target in (priv / "scoring_per_answer.csv", pub / "answers_scored.csv"):
-        with target.open("w", newline="") as f:
-            w = csv.DictWriter(f, fieldnames=list(rowsp[0]))
-            w.writeheader(); w.writerows(rowsp)
+    # Per-answer judgments stay local (docs/data-statement.md): published per-answer scores would be visible to the
+    # independent key reviewers and second scorer still to come. The sixteen withheld answers are the finding
+    # itself and are published in withheld_audit below.
+    with (priv / "scoring_per_answer.csv").open("w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=list(rowsp[0]))
+        w.writeheader(); w.writerows(rowsp)
     public = {k: v for k, v in res.items() if k != "withheld_audit"}
     public["withheld_audit"] = [{k: v for k, v in w.items()} for w in wa]
     (pub / "scoring_results.json").write_text(json.dumps(public, indent=2) + "\n")

@@ -34,7 +34,7 @@ def now():
 def priority_order(pkg):
     text = (pkg / '01_COLLECTION_INDEX.md').read_text()
     seen = []
-    for j in re.findall(r'\b([JK]\d{3})\b', text):
+    for j in re.findall(r'\b([JKMN]\d{3})\b', text):
         if j not in seen:
             seen.append(j)
     return seen

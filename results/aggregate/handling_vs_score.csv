@@ -1,9 +1,5 @@
 pathway,handling_decision,locked_score_class,items
-controlled,accept,acceptable,6
-controlled,accept,unscored,2
-controlled,minor_edit,acceptable,3
-controlled,minor_edit,unscored,1
-direct,accept,acceptable,4
-direct,accept,unscored,3
-direct,minor_edit,acceptable,2
-direct,minor_edit,unscored,3
+controlled,accept,acceptable,8
+controlled,minor_edit,acceptable,4
+direct,accept,acceptable,7
+direct,minor_edit,acceptable,5

@@ -109,6 +109,29 @@ python3 -B code/extensions/review/timing_session.py --self-test
 Instructions to send out: [../extensions/answer-key-review/REVIEWER_INSTRUCTIONS.md](../extensions/answer-key-review/REVIEWER_INSTRUCTIONS.md) and
 [../extensions/second-timer/TIMER_INSTRUCTIONS.md](../extensions/second-timer/TIMER_INSTRUCTIONS.md).
 
+## 6. Recompute every published figure (no cost)
+
+Run after any change to the score files. Each step reads the previous step's output; the order matters. On the
+researcher's machine the whole sequence is `bash run.sh refresh` in the local package.
+
+```
+P21=".../21_EXPERIMENT_EXECUTION_PACKAGE"        SCORES="$PKG/scores/extension_scores.json"
+JOIN="$P21/analysis/locked_score_gate_join.json"
+```
+
+| Order | Command | Writes |
+|---|---|---|
+| 1 | `python3 -B code/supplement/analyze_supplement.py --base "$P21" --extension-scores "$SCORES" --out-name supplement_results_96.json` | Every condition table, sensitivity, bound and the model contrast (private) |
+| 2 | `python3 -B code/extensions/review/analyze_scoring.py --join "$JOIN" --scores "$SCORES" --checks "$PKG/analysis/checks_v2_per_answer.csv" --timing "$P21/analysis/supplement/supplement_results.json" --out-private "$PKG/analysis" --out-public extensions/withheld-answers --compare "$P21/analysis/supplement/supplement_results_96.json"` | The same figures by a second route; stops if the two disagree |
+| 3 | `python3 -B code/supplement/reviewer_agreement.py --base "$P21" --extension-scores "$SCORES" --join "$JOIN"` | Reviewer agreement (private until exported) |
+| 4 | `python3 -B code/supplement/ai_judge.py --agree --package "<23_...>" --base "$P21" --extension-scores "$SCORES" --join "$JOIN"` | AI-judge agreement; `--agree` sends nothing |
+| 5 | `python3 -B code/supplement/export_public_tables.py --base "$P21" --judge "<23_...>" --claude-key "<25_...>" --claude-judge "<26_...>" --claude-judge-more "<26b_...>" --doc "<24_...>" --supplement supplement_results_96.json --out results/aggregate` | The public CSV tables; refuses to write a masked identifier or a local path |
+| 6 | `python3 -B code/extensions/collection/build_workbook.py --package "$PKG" --out "$PKG/analysis/Analysis_Workbook_Extension.xlsx"` | The extension workbook |
+| 7 | `python3 -B code/verify_hashes.py --write-manifest` | The release manifest, after the intended changes |
+
+The main analysis workbook is built by the paper's build scripts, which live with the paper, and its public
+copy by `code/supplement/public_workbook_copy.py`.
+
 ## Notes
 
 * Nothing here modifies primary-study files. Round-2 outputs are written beside them.

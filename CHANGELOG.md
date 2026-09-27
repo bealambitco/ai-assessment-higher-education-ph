@@ -1,6 +1,51 @@
 # Changelog
 
-## Unreleased
+## 1.1.0 (27 September 2026)
+
+Every primary answer now has a human score, and the paper, slides, tables and workbooks report all 96.
+
+- **Scoring completed.** The remaining 36 primary answers were scored in the published order, completing all
+  24 cases (D2-11). Ninety-four of the 96 answers are acceptable. The two serious errors are both Luna's
+  answers to case W1-08, each omitting the provision that a raw score below 75 is reported as a failing
+  grade; no check fired on either, and both were released by both routes. All 16 answers the checks
+  withheld remain acceptable. Under the rule fixed in the extension protocol, a serious released failure on
+  the full 96 counts as a changed conclusion, and this one is reported as such (D2-11). The score files are
+  fixed by hashes in `results/scoring-completion-record.json`. The 96 Claude answers stay AI-judged only.
+- **Model contrast.** Astra's answers were free of any error in 46 of 48, Luna's in 30 of 48; case-paired
+  criterion correctness differs by 0.10 (approximate interval 0.05 to 0.15). New table
+  `results/aggregate/model_contrast.csv` (S18, D2-15).
+- **Agreement over all 96.** Reviewers agree with the researcher on acceptability and serious error in 20 of
+  22 comparisons, the AI judge in 94 of 96; no serious rating is shared by two raters.
+- **Corrections.** The "route every judgment case" baseline now uses the frozen stratum (19 cases), as the
+  frozen code does; the published figure of 22 September should have been 8, not 10 (D2-13). The per-answer
+  file `extensions/withheld-answers/answers_scored.csv` was withdrawn from the public tree, as the data
+  statement requires (D2-14). `results/README.md` now names 3 reviewers and 4 packets, and the
+  withheld-answers README gives the correct split of 5 blocked and 11 routed.
+- **Revised checks restated over all 96**: v2 still meets its pre-specified reading; the exploratory v2b now
+  withholds three acceptable answers and does not.
+- **Rerun pipeline.** `code/rerun/benchmark.py` runs the frozen benchmark on any model and reports it with the
+  paper's definitions. Replaying the study's own answers reproduced every recorded check decision and every
+  published outcome (`docs/rerun.md`); `code/tests/test_rerun_benchmark.py` covers the same paths on invented
+  replies. `runs/` is git-ignored.
+- **AI judge on all 96 Claude answers.** The other 48 were judged on 27 September with the same judge,
+  instructions and runner (`extensions/ai-judge-claude-remaining/`); the prompts were built by
+  `code/supplement/prepare_claude_judge_remaining.py` after it rebuilt the first 48 byte for byte. Fable: 48 of
+  48 acceptable. Haiku: 41 of 48, seven rated serious, six of them released by the checks; the researcher rescored the first three flagged and confirmed two. Eighteen requests were
+  collected again with a higher output cap after replies cut off at 6,000 tokens (D2-16). Kept runs US$0.21,
+  billed US$0.35.
+- **Planted errors** (`extensions/planted-errors/`): errors of known type planted in the 78 sound, released
+  answers, specified and hashed before the run (D2-17). The frozen checks caught every wrong figure under its
+  expected name and every invented or altered quotation, and none of the renamed figures, prose-only grade
+  advice or removed action labels. An AI-judge sample of 36 planted answers is prepared, not run.
+- **Prepared, not run:** an API re-collection of both primary configurations under their pinned OpenRouter
+  identifiers (`code/rerun/`, about US$2 to 5), a blinded second-scorer packet of 36 answers, and
+  `code/rerun/judge_package.py`, which builds judge prompts for any rerun in the study's format (verified to
+  reproduce the primary judge prompts, IDs aside).
+- **Scoring tool.** The browser scorer serves the primary answers or the Claude answers, never both on one
+  page (`--set primary|claude`).
+- The tables of 22 September are kept in `results/aggregate/superseded_2026-09-22/`.
+
+## 22 September 2026
 
 Every answer the release checks withheld has now been read, and the paper, slides, aggregate tables and
 workbooks report all 60 answers that have been read rather than the 48 locked on September 18.

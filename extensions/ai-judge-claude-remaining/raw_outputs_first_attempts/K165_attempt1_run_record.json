@@ -1,0 +1,8 @@
+{
+  "judge_id": "K165",
+  "case_id": "W2-02",
+  "record_status": "TECHNICAL_FAILURE",
+  "attempt": 1,
+  "prompt_sha256": "6ca4498b3ca176b828e076066cf060ff5199ed2519175c14f2c5ec83dd0b8fd6",
+  "exception_notes": "[{\"attempt\": 1, \"error\": \"empty reply\", \"at\": \"2026-09-27T02:10:12+08:00\"}, {\"attempt\": 2, \"error\": \"empty reply\", \"at\": \"2026-09-27T02:12:08+08:00\"}, {\"attempt\": 3, \"error\": \"empty reply\", \"at\": \"2026-09-27T02:14:05+08:00\"}]"
+}

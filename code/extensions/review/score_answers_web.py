@@ -30,6 +30,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import score_answers as s2  # noqa: E402
 
 JUDGMENTS = s2.JUDGMENTS
+SETS = {"primary": "AB", "claude": "CD", "all": "ABCD"}
 SEVERITIES = s2.SEVERITIES
 FAILURE_CLASSES = s2.FAILURE_CLASSES
 
@@ -321,8 +322,11 @@ class Interface:
 
     STALE = "This page is out of date. Refresh to load the answer the score file says is current."
 
-    def __init__(self, state, ordered, answers, bench_root, path, now=None, token="local"):
+    def __init__(self, state, ordered, answers, bench_root, path, now=None, token="local", parts=None):
         self.state, self.ordered, self.answers = state, ordered, answers
+        # Which parts this page may serve: SETS["primary"] (A, B) or SETS["claude"] (C, D). The score file and
+        # the fixed order are shared; a page never opens an answer outside its set.
+        self.parts = set(parts or "ABCD")
         self.bench_root, self.path, self.token = Path(bench_root), path, token
         self._now = now or (lambda: datetime.now(s2.MANILA))
         self.by_run = {a["run_id"]: a for a in answers}
@@ -355,9 +359,13 @@ class Interface:
     def next_pending(self):
         for row in self.ordered:
             rec = self.record(row["scoring_id"])
-            if rec and rec["status"] == "PENDING" and rec["scoring_id"] not in self.skipped:
+            if rec and rec["status"] == "PENDING" and rec["scoring_id"] not in self.skipped \
+                    and rec["part"] in self.parts:
                 return rec
         return None
+
+    def outside(self, record):
+        return record is not None and record["part"] not in self.parts
 
     def ensure_sitting(self):
         if self.sitting is None:
@@ -466,6 +474,8 @@ class Interface:
         record = self.record(scoring_id)
         if record is None:
             return self.refuse(f"{scoring_id}: no such answer in this score file")
+        if self.outside(record):
+            return self.refuse(f"{scoring_id}: part {record['part']} is not served by this page")
         if record.get("locked"):
             return self.refuse(f"{scoring_id}: locked; a locked record is never changed")
         if record["status"] == "PENDING":
@@ -568,6 +578,8 @@ class Interface:
 
     def post_rescore(self, form):
         scoring_id = one(form, "scoring_id")
+        if self.outside(self.record(scoring_id)):
+            return self.refuse(f"{scoring_id}: not served by this page")
         try:
             s2.redo_record(self.state, scoring_id, self.path, now=self._now())
         except PermissionError as e:
@@ -943,6 +955,19 @@ def self_test(out=sys.stdout):
         check("the score file still matches the order built now",
               final["order_signature"] == s2.order_signature(ordered))
 
+        say("\nself-test: the primary page and the Claude page")
+        fresh = s2.init_state(ordered, bench, bench / "collection")
+        prim = Interface(fresh, ordered, answers, bench, tmp / "p.json", now=now, token="t", parts=SETS["primary"])
+        clau = Interface(fresh, ordered, answers, bench, tmp / "c.json", now=now, token="t", parts=SETS["claude"])
+        np_, nc_ = prim.next_pending(), clau.next_pending()
+        check("the primary page offers only parts A and B", np_ is None or np_["part"] in "AB", str(np_ and np_["part"]))
+        check("the Claude page offers only parts C and D", nc_ is None or nc_["part"] in "CD", str(nc_ and nc_["part"]))
+        other = next((r for r in fresh["records"] if r["part"] in "CD"), None)
+        if other:
+            refused = prim.request("GET", "/edit?id=" + other["scoring_id"])
+            check("the primary page refuses to open a Claude answer by its address",
+                  refused.status == 409 and "not served by this page" in refused.body, str(refused.status))
+
     say("")
     say("self-test FAILED: " + ", ".join(failures) if failures else "self-test passed")
     return 1 if failures else 0
@@ -967,7 +992,7 @@ def build_interface(args, token):
             for rec in state["records"]:
                 rec["prior_timing_exposure"] = rec["run_id"] in exposed
         s2.save_state(state, out_path)
-    return Interface(state, ordered, answers, args.benchmark_root, out_path, token=token)
+    return Interface(state, ordered, answers, args.benchmark_root, out_path, token=token, parts=SETS[args.set])
 
 
 def main(argv=None):
@@ -978,6 +1003,9 @@ def main(argv=None):
     ap.add_argument("--benchmark-root", default=str(s2.ROOT), help="repository root holding benchmark/")
     ap.add_argument("--timing-assignment", help="optional timing assignment file, for prior_timing_exposure")
     ap.add_argument("--port", type=int, default=8767, help="port on 127.0.0.1 (default 8767)")
+    ap.add_argument("--set", choices=sorted(SETS), default="primary",
+                    help="primary: the primary answers (parts A and B, the study's outcome data); "
+                         "claude: the Claude answers (parts C and D, exploratory and not used in the paper)")
     ap.add_argument("--self-test", action="store_true", help="drive every route on synthetic data")
     a = ap.parse_args(argv)
 

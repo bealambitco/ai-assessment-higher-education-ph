@@ -101,6 +101,8 @@ evidence than a clock, and the paper says so wherever these items are used.
 
 ## D2-07. Reading of the answers stopped on 22 September 2026, before the cutoff (22 September 2026)
 
+*Superseded in part on 27 September 2026: scoring of the primary answers resumed in the same order and was completed. See D2-11. The record below is left as written.*
+
 **What happened.** [scoring-plan.md](scoring-plan.md) fixed a cutoff of 30 November 2026 and an order in four
 parts. Reading stopped on 22 September 2026 with 12 of the 144 scheduled answers read: all 10 of Part A, the
 answers the frozen checks had withheld and nobody had ever read, and the 2 answers of Part B that complete
@@ -143,8 +145,8 @@ rather than hidden. Nothing in the returned file was edited.
 ## D2-09. A post-hoc diagnostic on the quotation check (22 September 2026)
 
 **What happened.** Reading the withheld answers showed that three acceptable answers were blocked by the
-quotation check on the same case. The diagnostic that followed — searching for each unmatched quotation in
-the whole prompt rather than in the policy excerpt alone — was chosen after that result was known.
+quotation check on the same case. The diagnostic that followed, searching for each unmatched quotation in
+the whole prompt rather than in the policy excerpt alone, was chosen after that result was known.
 
 **What was done.** `code/extensions/revised_checks/quotation_scope.py` reports, for all 96 primary answers,
 how many quotations were in the excerpt, elsewhere in the prompt, or nowhere. It changes no decision and is
@@ -168,3 +170,110 @@ re-derive the same figures from the item-level record.
 **How it is reported.** Both sets of figures appear side by side in
 `results/aggregate/timing_summary.csv` and in the paper: the earlier ones, which left out all four items,
 and the clarified ones, which include the three explained items and still leave out the fourth.
+
+## D2-11. Scoring of the primary answers completed; the Claude answers left to the AI judge (27 September 2026)
+
+**What happened.** After the stop recorded in D2-07, the researcher resumed scoring in the published order
+and completed Part B on 27 September 2026 (last judgment 00:52 +08:00). All 48 primary answers of Parts A and
+B are scored, so all 96 primary answers now have a human score; none was marked Cannot judge. Parts C and D,
+the 96 Claude answers, were not scored by a person: by the researcher's decision on the same date, the Claude
+configurations remain exploratory and are reported through the AI judge only, as they already were.
+
+**Why it matters.** The last 36 primary answers were scored after results from the first 60 had been
+published, in which no serious error had been found. The scorer therefore knew the published pattern. Two
+of those 36 answers were rated Major, which runs against that pattern, but prior knowledge cannot be ruled
+out by assertion and is reported as a limitation. Eight of the answers compared with independent reviewers
+were scored after the reviewer returns had been opened; the paper separates those comparisons from the
+fourteen made against judgments locked before any return was opened.
+
+**What protects the result.** The order was fixed and published before the second stage began, so which
+answers were scored, and when, was not chosen in the light of their content. The locked 48 were not revised.
+The completed score files are fixed by the SHA-256 hashes in
+[results/scoring-completion-record.json](../results/scoring-completion-record.json), written on 27 September
+2026 and verified against the lock record for the first 48; any later change to a judgment would change the
+hash. The records were hashed rather than flagged with the scoring tool's `--lock` option, and the hash
+serves the same purpose.
+
+**How it is reported.** The paper, slides and tables report all 96 answers, date the completion and state the
+limitation above. D2-07's bounds for unscored answers no longer change any figure.
+
+**The pre-specified test of a changed conclusion is met.** [extension-protocol.md](extension-protocol.md) fixed,
+before any extension result existed, that a primary-study conclusion counts as changed if, on the full 96
+answers, any serious released failure appears in the primary comparison. Two do. The conclusion published on
+18 and 22 September, that the answers held up and the checks had no error to stop, is therefore reported as
+changed, not refined: the checks released both serious errors. The direction of the direct-versus-checked
+comparison did not reverse for either configuration.
+
+## D2-12. Six judgments were revised within the sitting in which they were made (27 September 2026)
+
+**What happened.** The scoring tool keeps every earlier record when a judgment is revised. Six second-stage
+records carry such a revision, each made within minutes and within the same sitting. One changed an answer's
+acceptability: a W1-08 answer was first recorded as Minor and changed to Major about three minutes later, after
+another answer to the same case had been scored and before the case's last two answers were scored. One moved from Cannot judge to
+Minor. Four moved between None and Minor, or were re-entered without a change of label.
+
+**How it is reported.** The final records are used, the earlier ones are kept in the score file, and the
+paper states the count and the one change of acceptability (Appendix J).
+
+## D2-13. The "route every judgment case to a person" baseline used the wrong case set (27 September 2026)
+
+**What happened.** The recomputed baseline in `analyze_supplement.py` (S17) and `analyze_scoring.py` treated
+every W1 and W2 case as a judgment case, sixteen cases in all. The frozen `analyze.py` uses the stratum in the
+control profiles, under which nineteen cases are judgment-dominant (every case except W2-07, W3-01, W3-02,
+W3-04 and W3-08). The paper of 22 September reported "10 of 48 per configuration" for this baseline; under
+the frozen definition the figure at that date was 8.
+
+**What was done.** Both scripts now read the stratum from `benchmark/controls/control_profiles.json`, exactly
+as the frozen code does. Over all 96 answers the baseline releases 10 useful answers of 48 per configuration
+and contains both serious errors.
+
+**How it is reported.** The corrected figures appear in the paper, the tables and the workbook; the tables of
+22 September are kept in `results/aggregate/superseded_2026-09-22/`.
+
+## D2-14. A per-answer score file was withdrawn from the public tree (27 September 2026)
+
+**What happened.** `extensions/withheld-answers/answers_scored.csv`, published on 22 September, listed the
+score of every answer read at that date with its case, configuration and repetition. That contradicts the
+data statement, under which per-answer scores stay local, and it would let the independent key reviewers and
+the second marker still to come see the researcher's judgments.
+
+**What was done.** The file is no longer written to the public tree, and the 22 September copy was removed.
+It remains in the repository's history. The sixteen withheld answers, which are the finding itself, are still
+published in `scoring_results.json`.
+
+## D2-15. A case-paired model contrast was added after all answers were scored (27 September 2026)
+
+**What happened.** RQ1 asks how the two configurations differ in correctness. The frozen code compares them
+case by case on useful and serious release only. With every answer scored, the configurations differ on
+completeness, so the supplementary analysis (S18) adds the same case-paired comparison, with the frozen
+bootstrap and seed, for criterion correctness, answers with no error, acceptability and serious error.
+
+**How it is reported.** As a post-lock addition answering a pre-specified question, in
+`results/aggregate/model_contrast.csv` and the paper (Section 4 and Table G1), with its intervals labelled
+approximate.
+
+## D2-16. The AI judge on the other 48 Claude answers needed a higher output cap (27 September 2026)
+
+**What happened.** The judge's first pass over the 48 Claude answers not judged on 18 September used the
+runner's default cap of 6,000 output tokens with reasoning set to high. Four replies were cut off at exactly
+6,000 tokens, 5,242 to 5,959 of them reasoning, so their JSON was incomplete; five returned no content in
+three attempts each, consistent with the same cap; nine were not attempted because the API key expired.
+
+**What was done.** The four cut-off replies and all nine run records were kept unchanged in
+`raw_outputs_first_attempts/` of the package, and the 18 answers were collected again with a cap of 16,000
+tokens, as for the other collections (D2-01). Nothing else changed: same model identifier, instructions,
+prompts and reasoning setting. All 48 replies then validated. The billing export of 27 September shows 75
+requests and US$0.35 in all, of which the 48 kept replies account for US$0.21.
+
+**How it is reported.** The judge results cover all 96 Claude answers and stay AI-judged. The four answers the
+judge newly rated serious have not been rescored by a person.
+
+## D2-17. A planted-error test of the checks was added after the natural errors were known (27 September 2026)
+
+**What happened.** With every primary answer scored, all confirmed serious errors were of kinds the checks do
+not examine, so the natural answers could not show what the checks catch. A planted-error test was specified,
+and hashed with its code, before any planted answer was run
+([../extensions/planted-errors/SPECIFICATION.md](../extensions/planted-errors/SPECIFICATION.md)).
+
+**How it is reported.** As a test of the checks' design on mechanically planted errors, not as a rate in use,
+and as designed after the natural errors were known. Every result matched the reading stated beforehand.
