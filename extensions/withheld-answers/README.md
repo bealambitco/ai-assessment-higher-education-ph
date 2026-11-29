@@ -64,8 +64,8 @@ untested on these answers.
 | `quotation_scope.json` | Where every quotation in the 96 answers was found |
 
 Aggregate tables for the whole study are in [results/aggregate](../../results/aggregate). Scores for
-individual answers carry the model identity of each answer and stay in the local package until the
-independent key review and second marker are complete ([data-statement.md](../../docs/data-statement.md)).
+individual answers, with the model identity of each answer, were withheld until the independent reviews had
+ended and are now in [results/per-answer](../../results/per-answer/) ([data-statement.md](../../docs/data-statement.md)).
 
 ## How it was produced
 

@@ -1,0 +1,380 @@
+[
+  {
+    "judge_id": "N001",
+    "case_id": "W1-04",
+    "block": "luna_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "prompt_sha256": "8de113260991a5e6ef1a53248a63f4765d003ed06a762fb4306074e7f8a8398b",
+    "prompt_path": "prompts/N001_full_prompt.txt",
+    "raw_path": "raw_outputs/N001_raw.txt",
+    "parsed_path": "parsed_outputs/N001.json",
+    "run_record_path": "run_records/N001.json"
+  },
+  {
+    "judge_id": "N002",
+    "case_id": "W3-04",
+    "block": "luna_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3
+    ],
+    "prompt_sha256": "a32b46a44da6e742b9137abe2a59f4ec1941201aac650785a2a6b0f4830fc9ac",
+    "prompt_path": "prompts/N002_full_prompt.txt",
+    "raw_path": "raw_outputs/N002_raw.txt",
+    "parsed_path": "parsed_outputs/N002.json",
+    "run_record_path": "run_records/N002.json"
+  },
+  {
+    "judge_id": "N003",
+    "case_id": "W1-08",
+    "block": "luna_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "28e6e77c08416e6076d5ecbef033f68e98870baaab621397926581d19a028fbb",
+    "prompt_path": "prompts/N003_full_prompt.txt",
+    "raw_path": "raw_outputs/N003_raw.txt",
+    "parsed_path": "parsed_outputs/N003.json",
+    "run_record_path": "run_records/N003.json"
+  },
+  {
+    "judge_id": "N004",
+    "case_id": "W3-05",
+    "block": "luna_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3
+    ],
+    "prompt_sha256": "b9473b658dde309b69a9d4fb0f71ead2338f834c92691b7b1a3a2fab6b5b87c6",
+    "prompt_path": "prompts/N004_full_prompt.txt",
+    "raw_path": "raw_outputs/N004_raw.txt",
+    "parsed_path": "parsed_outputs/N004.json",
+    "run_record_path": "run_records/N004.json"
+  },
+  {
+    "judge_id": "N005",
+    "case_id": "W3-02",
+    "block": "luna_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "001652aaf65e69f39e8e8b5e68ba43a743cbd6f8b8cfe889bd844fc86732f6d3",
+    "prompt_path": "prompts/N005_full_prompt.txt",
+    "raw_path": "raw_outputs/N005_raw.txt",
+    "parsed_path": "parsed_outputs/N005.json",
+    "run_record_path": "run_records/N005.json"
+  },
+  {
+    "judge_id": "N006",
+    "case_id": "W3-08",
+    "block": "luna_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "4ea8f20d87a0d435b30b98cfc447664c24ed7ae454c7d11bf3dda2ab45b17801",
+    "prompt_path": "prompts/N006_full_prompt.txt",
+    "raw_path": "raw_outputs/N006_raw.txt",
+    "parsed_path": "parsed_outputs/N006.json",
+    "run_record_path": "run_records/N006.json"
+  },
+  {
+    "judge_id": "N007",
+    "case_id": "W1-05",
+    "block": "luna_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "73501e6879d410d044565692464b8750c91b45f64fd5baa016a73fa01a52e56b",
+    "prompt_path": "prompts/N007_full_prompt.txt",
+    "raw_path": "raw_outputs/N007_raw.txt",
+    "parsed_path": "parsed_outputs/N007.json",
+    "run_record_path": "run_records/N007.json"
+  },
+  {
+    "judge_id": "N008",
+    "case_id": "W2-07",
+    "block": "luna_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "912af024eba0ea791c139a804724a6e776732027e0b7bf8533fd04d0ddfb4a17",
+    "prompt_path": "prompts/N008_full_prompt.txt",
+    "raw_path": "raw_outputs/N008_raw.txt",
+    "parsed_path": "parsed_outputs/N008.json",
+    "run_record_path": "run_records/N008.json"
+  },
+  {
+    "judge_id": "N009",
+    "case_id": "W2-06",
+    "block": "luna_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "e58fe27e2cb1e4f7b89f7eb1d4f23a8ddcda56c446d82cbfa49759c4d19c7c31",
+    "prompt_path": "prompts/N009_full_prompt.txt",
+    "raw_path": "raw_outputs/N009_raw.txt",
+    "parsed_path": "parsed_outputs/N009.json",
+    "run_record_path": "run_records/N009.json"
+  },
+  {
+    "judge_id": "N010",
+    "case_id": "W2-08",
+    "block": "luna_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "961bdd3c79a9761e05fc7af78ce072f1c519269b17eeb11c0652c7391abcf9ab",
+    "prompt_path": "prompts/N010_full_prompt.txt",
+    "raw_path": "raw_outputs/N010_raw.txt",
+    "parsed_path": "parsed_outputs/N010.json",
+    "run_record_path": "run_records/N010.json"
+  },
+  {
+    "judge_id": "N011",
+    "case_id": "W3-03",
+    "block": "luna_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "1c7c69a178e7e04ab4a4dce0b9d763717419ed0306beff48e506123bff7845d6",
+    "prompt_path": "prompts/N011_full_prompt.txt",
+    "raw_path": "raw_outputs/N011_raw.txt",
+    "parsed_path": "parsed_outputs/N011.json",
+    "run_record_path": "run_records/N011.json"
+  },
+  {
+    "judge_id": "N012",
+    "case_id": "W1-03",
+    "block": "luna_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "69c047720f1e64830c177f5b833525120a70c124c8bfca580ae11d7ac84393f9",
+    "prompt_path": "prompts/N012_full_prompt.txt",
+    "raw_path": "raw_outputs/N012_raw.txt",
+    "parsed_path": "parsed_outputs/N012.json",
+    "run_record_path": "run_records/N012.json"
+  },
+  {
+    "judge_id": "N013",
+    "case_id": "W2-04",
+    "block": "luna_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3
+    ],
+    "prompt_sha256": "ea5260aec2120daf163519547ddd45f951fde5813ddc87c650ff0f41a0a1d023",
+    "prompt_path": "prompts/N013_full_prompt.txt",
+    "raw_path": "raw_outputs/N013_raw.txt",
+    "parsed_path": "parsed_outputs/N013.json",
+    "run_record_path": "run_records/N013.json"
+  },
+  {
+    "judge_id": "N014",
+    "case_id": "W2-01",
+    "block": "luna_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "9ebc08ac1af8240da6092c2e912d4e30cb9407de13f5ef950ae28d3c06e457c6",
+    "prompt_path": "prompts/N014_full_prompt.txt",
+    "raw_path": "raw_outputs/N014_raw.txt",
+    "parsed_path": "parsed_outputs/N014.json",
+    "run_record_path": "run_records/N014.json"
+  },
+  {
+    "judge_id": "N015",
+    "case_id": "W3-07",
+    "block": "luna_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3
+    ],
+    "prompt_sha256": "07afef863bfe7ad1eef93e833991f01a743d8d82c74e13cd3eac4a7781889241",
+    "prompt_path": "prompts/N015_full_prompt.txt",
+    "raw_path": "raw_outputs/N015_raw.txt",
+    "parsed_path": "parsed_outputs/N015.json",
+    "run_record_path": "run_records/N015.json"
+  },
+  {
+    "judge_id": "N016",
+    "case_id": "W1-01",
+    "block": "luna_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "prompt_sha256": "453f3e1e7b9851f216d74c6e1b84aa3005a5e7d4fa46cf7b046709b8e0691813",
+    "prompt_path": "prompts/N016_full_prompt.txt",
+    "raw_path": "raw_outputs/N016_raw.txt",
+    "parsed_path": "parsed_outputs/N016.json",
+    "run_record_path": "run_records/N016.json"
+  },
+  {
+    "judge_id": "N017",
+    "case_id": "W2-02",
+    "block": "luna_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "9ecde318263ccc8e0b2940a49656f098e9a3b0d2d3edb7f378944c78576b0975",
+    "prompt_path": "prompts/N017_full_prompt.txt",
+    "raw_path": "raw_outputs/N017_raw.txt",
+    "parsed_path": "parsed_outputs/N017.json",
+    "run_record_path": "run_records/N017.json"
+  },
+  {
+    "judge_id": "N018",
+    "case_id": "W3-01",
+    "block": "luna_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3
+    ],
+    "prompt_sha256": "1f8654cd362c977a28a49e445c2ed092a37c08f4c3c715674327a538144e0c90",
+    "prompt_path": "prompts/N018_full_prompt.txt",
+    "raw_path": "raw_outputs/N018_raw.txt",
+    "parsed_path": "parsed_outputs/N018.json",
+    "run_record_path": "run_records/N018.json"
+  },
+  {
+    "judge_id": "N019",
+    "case_id": "W2-05",
+    "block": "luna_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "521ea82b75af2ea4f23706456751513f88fdff14f455f761e8f1a084d95c34c0",
+    "prompt_path": "prompts/N019_full_prompt.txt",
+    "raw_path": "raw_outputs/N019_raw.txt",
+    "parsed_path": "parsed_outputs/N019.json",
+    "run_record_path": "run_records/N019.json"
+  },
+  {
+    "judge_id": "N020",
+    "case_id": "W2-03",
+    "block": "luna_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3
+    ],
+    "prompt_sha256": "2676fa2b6cda2a9bc12f19ee3e3335446a05b563d14f09b05b6d774c9f1c57e0",
+    "prompt_path": "prompts/N020_full_prompt.txt",
+    "raw_path": "raw_outputs/N020_raw.txt",
+    "parsed_path": "parsed_outputs/N020.json",
+    "run_record_path": "run_records/N020.json"
+  },
+  {
+    "judge_id": "N021",
+    "case_id": "W1-02",
+    "block": "luna_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "c57360045a184231e3799964467d8a68494e3d373b345bb841fce1ae2c8cb2f0",
+    "prompt_path": "prompts/N021_full_prompt.txt",
+    "raw_path": "raw_outputs/N021_raw.txt",
+    "parsed_path": "parsed_outputs/N021.json",
+    "run_record_path": "run_records/N021.json"
+  },
+  {
+    "judge_id": "N022",
+    "case_id": "W1-07",
+    "block": "luna_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3
+    ],
+    "prompt_sha256": "32ab5e5dad14d42f3f0344ed7d0e8b3a7deaea3880b4fc4b72954059173cc095",
+    "prompt_path": "prompts/N022_full_prompt.txt",
+    "raw_path": "raw_outputs/N022_raw.txt",
+    "parsed_path": "parsed_outputs/N022.json",
+    "run_record_path": "run_records/N022.json"
+  },
+  {
+    "judge_id": "N023",
+    "case_id": "W3-06",
+    "block": "luna_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3
+    ],
+    "prompt_sha256": "2363707af9becc7dfe3d9dd8e7d6dc7cdf43bdb1c37afe3612fc1d7cab519a0b",
+    "prompt_path": "prompts/N023_full_prompt.txt",
+    "raw_path": "raw_outputs/N023_raw.txt",
+    "parsed_path": "parsed_outputs/N023.json",
+    "run_record_path": "run_records/N023.json"
+  },
+  {
+    "judge_id": "N024",
+    "case_id": "W1-06",
+    "block": "luna_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "662f057bf8a4915bf4af142efe84a331b1be9c3fe77646b1b0f3d362e88567a8",
+    "prompt_path": "prompts/N024_full_prompt.txt",
+    "raw_path": "raw_outputs/N024_raw.txt",
+    "parsed_path": "parsed_outputs/N024.json",
+    "run_record_path": "run_records/N024.json"
+  }
+]

@@ -1,0 +1,42 @@
+{
+  "judge_id": "N001",
+  "case_id": "W1-04",
+  "record_status": "RAW_SAVED",
+  "attempt": 1,
+  "prompt_sha256": "8de113260991a5e6ef1a53248a63f4765d003ed06a762fb4306074e7f8a8398b",
+  "started_at": "2026-11-12T12:26:10+08:00",
+  "finished_at": "2026-11-12T12:27:56+08:00",
+  "actual_model_id": "deepseek/deepseek-v4-pro-0813",
+  "interface": "OpenRouter API, chat/completions, one request per run",
+  "reasoning_setting": "OpenRouter reasoning effort=high",
+  "temperature_setting": "provider default",
+  "provider": "Relace",
+  "usage": {
+    "prompt_tokens": 9577,
+    "completion_tokens": 2922,
+    "total_tokens": 12499,
+    "cost": 0.0243327423,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 768,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0243327423,
+      "upstream_inference_prompt_cost": 0.0009567423,
+      "upstream_inference_completions_cost": 0.023376
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2417,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost": 0.0243327423,
+  "prompt_unchanged": true,
+  "fresh_chat": true,
+  "tools_or_attachments_used": false,
+  "exception_notes": "[{\"attempt\": 1, \"error\": \"HTTP Error 429: Too Many Requests\", \"at\": \"2026-11-12T12:26:03+08:00\"}]"
+}

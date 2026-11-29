@@ -1,5 +1,35 @@
 # Changelog
 
+## 1.2.0 (29 November 2026)
+
+The revision for EDUNINE 2027, which accepted the conference version subject to revisions on 5 November 2026.
+Nothing frozen and no locked score was changed; everything below is reported beside the original results.
+
+- **Answer-key review.** An independent higher-education expert reviewed all 24 keys in four parts and judged all
+  90 criteria correct and all 90 locators supporting; one criterion left blank in the returned file was
+  confirmed by email. A second key reviewer did not return. No key changed
+  (`extensions/answer-key-review/`, `results/aggregate/answer_key_review_summary.csv`, D2-21, D2-22).
+- **Further scoring.** Two further reviewers, an instructor and an audit professional, scored 16 responses on 14
+  answers from the unused September packets. Agreement with the researcher: acceptability 12 of 16 (kappa
+  −0.10), serious error 15 of 16 (kappa 0 by construction), exact severity 10 of 16, criteria 47 of 56. The one
+  researcher-rated serious answer reviewed was rated Minor (`results/aggregate/further_reviewer_agreement.csv`,
+  D2-19, D2-20, D2-23).
+- **API re-collection, now run.** Registered on OSF on 12 November 2026 before collection
+  (https://osf.io/fvt7p), then 48 answers collected under pinned identifiers with no tools. All 48 acceptable to
+  the AI judge; one quotation found nowhere, so the registered reading gives no conclusion either way
+  (`extensions/api-rerun/`, D2-18).
+- **Per-answer scores published.** All 96 locked scores and 360 criterion judgments, with
+  `code/supplement/check_per_answer_scores.py`, which rebuilds Table 3 of the working paper (Table II of the EDUNINE version) from them (`results/per-answer/`,
+  D2-24). This reverses D2-14 now that every blind review has ended. Masking keys and returned reviewer files stay
+  unpublished.
+- **The 96 primary answers published by run**, with their collection receipts; re-running the checks on them
+  reproduces all 96 recorded decisions (`results/primary-answers/`, D2-26).
+- **Rules and records.** The reporting rules, Amendment 1, Correction 1, the packet updates and the OSF record,
+  each hashed (`docs/revision-2026-11/`). The brief public period of the repository on 5 to 6 November 2026 is
+  recorded (D2-25).
+- **Documentation.** README (origin of the study and the revision), data statement, results, extensions and
+  ethics pages updated to match.
+
 ## 1.1.0 (27 September 2026)
 
 Every primary answer now has a human score, and the paper, slides, tables and workbooks report all 96.

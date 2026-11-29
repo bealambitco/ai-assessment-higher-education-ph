@@ -277,3 +277,105 @@ and hashed with its code, before any planted answer was run
 
 **How it is reported.** As a test of the checks' design on mechanically planted errors, not as a rate in use,
 and as designed after the natural errors were known. Every result matched the reading stated beforehand.
+
+## D2-18. An API re-collection was added for the conference revision (12 November 2026)
+
+**What happened.** A peer reviewer of EDUNINE 2027 paper 142 asked whether the primary answers, collected by
+hand through the Codex interface, could have drawn on tools or project files. The re-collection prepared on
+27 September 2026 was registered on OSF on 12 November 2026 (<https://osf.io/fvt7p>, embargoed until
+31 December 2027) and collected the same day: 48 answers, one per case per configuration, under pinned
+identifiers, with no tools.
+
+**Departures noted during the run.** OpenRouter routed all 48 judgments through the host Relace, where the
+earlier judge runs mostly used Baidu; model and settings were the same. The first Luna judge run stopped after 18
+of 24 on a malformed reply and was resumed for the 6 missing answers only. The researcher did not score the 48
+answers, which the registration allowed.
+
+**How it is reported.** Under the registered reading: one quotation found nowhere, so no conclusion either way
+([../extensions/api-rerun/](../extensions/api-rerun/)).
+
+## D2-19. Reporting rules for the revision; packets replace the single second scorer (5 to 6 November 2026)
+
+**What happened.** The rules of 5 November 2026 planned two key reviewers and one second scorer on a fixed sample
+of 36 answers. Amendment 1 (6 November) replaced the single second scorer with the unused September packets,
+offered in a fixed order. Correction 1 (6 November) recorded that three of those packets (A2, C2, D2) had
+already been sent in September 2026, which the rules had wrongly denied. All three files are hashed in
+[revision-2026-11/](revision-2026-11/).
+
+**Departure from Amendment 1.** The 36-answer reserve packet was to be used if the packets holding case W1-08
+were not back by 20 November 2026. Returns were unopened until the stop date, so this could not be known in
+time, and the reserve was not sent.
+
+## D2-20. Packet F1 was rebuilt, and one reviewer was moved from C2 to F1 (6 to 12 November 2026)
+
+**What happened.** On the author's instruction, F1 was first rebuilt as Main and Extra files, then, before
+anything was sent, as Core v2 (6 answers, with the priority answer in case W1-08 and the two shared answers) and
+Optional v2 (4). The earlier files were set aside unsent. The reviewer who held C2 since September was asked to
+score F1 Core v2 instead. Neither file was returned.
+
+## D2-21. The key review was split into four parts per reviewer (12 November 2026)
+
+**What happened.** The 24-case packet was about 150 pages. It was split into four parts of six cases per
+reviewer, using the sets in [../extensions/answer-key-review/PACKETS.md](../extensions/answer-key-review/PACKETS.md),
+with the two reviewers given the parts in opposite orders. The case text and form fields are identical to the
+full packet.
+
+## D2-22. Key review returned by one reviewer; one blank criterion confirmed by email (29 November 2026)
+
+**What happened.** The rules planned two key reviewers. Key reviewer 1 returned all four parts; Key reviewer 2
+did not return. In the returned files one criterion (W1-08, criterion 3) was left blank. The author asked by
+email, and the reviewer replied Correct, with the locator supporting. The returned file was not edited; the
+reply is held by the author.
+
+**How it is reported.** All 90 criteria correct and all 90 locators supporting, with the email confirmation
+stated, and no reviewer-to-reviewer agreement, because there is one return.
+
+## D2-23. Further scoring returns, coverage as it turned out (29 November 2026)
+
+**What happened.** Of the packets out, A2 Core (an instructor) and F2 Core and Optional (an audit professional)
+were returned: 16 responses on 14 answers. D2, C2, E1 Core and F1 Core v2 were not returned by the stop date of
+27 November 2026; B1, B2 and E2 were never sent. Returns were opened after the stop date, at intake on 29 November 2026.
+
+**How it is reported.** Separately from the 22 September responses, as counts with kappa, in
+[../results/aggregate/further_reviewer_agreement.csv](../results/aggregate/further_reviewer_agreement.csv).
+The sample is whatever returned, so it is not an estimate for all 96 answers. Of the two answers the researcher
+rated serious, one was reviewed and was rated Minor, with the omitted provision marked Incomplete; no serious
+rating is shared by two raters.
+
+**Departures from the rules.** The rules said fees were fixed and paid on return. No reviewer was paid (the
+author's report), so the paper's acknowledgment mentions no payment. The rules asked for a signed declaration;
+instead, each reviewer gave written consent by email, chat or within the returned document, and each confirmed
+that they had not seen the study's results or the repository (the author's report).
+
+## D2-24. Per-answer scores are published (29 November 2026)
+
+**What happened.** D2-14 withdrew a per-answer score file so that the key reviewers and the second marker could
+not see the researcher's judgments. With every blind review ended at the stop date, the author decided to publish
+all 96 locked scores and their 360 criterion judgments.
+
+**What was done.** [../results/per-answer/](../results/per-answer/) holds them, keyed by case, configuration and
+repetition, with a script that rebuilds Table 3 of the working paper (Table II of the EDUNINE version) from them. The masking keys, the researcher's written
+evidence for each criterion and the returned reviewer files stay unpublished. A file returned after this date
+would no longer be blind and would be reported as such.
+
+## D2-26. The 96 primary answers are published by run (29 November 2026)
+
+**What happened.** The answers were already public inside the AI-judge prompts, but only under judge aliases, so
+nobody outside could re-run the checks on them. With every blind review ended, the author decided to publish them
+by case, configuration and repetition, with their collection receipts.
+
+**What was done.** [../results/primary-answers/](../results/primary-answers/) holds the 96 raw replies (each
+matching the SHA-256 recorded at the score lock) and receipts. Re-run through `code/rerun/benchmark.py`, they give
+96 of 96 recorded check decisions and the published quotation counts. The judge aliases can now be matched to runs
+by their text; the masking key files stay unpublished.
+
+## D2-25. The repository was briefly public during the revision (5 to 6 November 2026)
+
+**What happened.** The author made the repository public on 5 November 2026 and private again by 6 November,
+before any November packet was sent. The September packets A2, C2 and D2 were already out; every reviewer whose
+return is reported confirmed in writing that they had not seen the results or the repository (D2-23). At that
+time the repository held aggregate results only, though its history held the 60 per-answer scores withdrawn
+under D2-14.
+
+**How it is reported.** Here, so that a reader can weigh whether a reviewer could have seen results. It does not
+change any result.

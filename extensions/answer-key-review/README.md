@@ -1,12 +1,14 @@
 # Answer-key review
 
-**Status, 21 September 2026: prepared and held.** The packets, instructions and intake are ready, and the
+**Status, 29 November 2026: done, with one of two reviewers.** In the November 2026 revision the packets were split into four parts per reviewer and sent to two reviewers. Key reviewer 1, a higher-education expert, returned all four parts and judged all 90 criteria correct and all 90 locators supporting (one criterion, left blank in the file, was confirmed by email). Key reviewer 2 did not return by the stop date. Results: [`../../results/aggregate/answer_key_review_summary.csv`](../../results/aggregate/answer_key_review_summary.csv); details under [Status](#status) below. No key was changed.
+
+*Earlier status, kept for the record:* **21 September 2026: prepared and held.** The packets, instructions and intake are ready, and the
 four-packet split covers all 24 cases, but they have not been sent. Independent reviewer effort in this round
 goes to scoring model answers instead. Until these are sent and returned, the study continues to state, as it
 does now, that the answer keys were drafted with AI assistance and settled by one person, with no independent
 expert validation.
 
-Extension ("v2") work, prepared September 20, 2026. Nothing here has been sent or returned yet.
+Extension ("v2") work, prepared September 20, 2026, and sent and returned in November 2026 (see [Status](#status)).
 
 ## Why this exists
 
@@ -167,6 +169,36 @@ Each packet is identified by its file name. The reviewer's typed name is **not**
 
 ## Status
 
-No packet has been generated for sending, no reviewer has been approached, and no return exists. When that
-changes, record the date, the case list, the packet hashes and the actual coverage here, and add a dated
-entry to [`docs/deviations.md`](../../docs/deviations.md).
+**29 November 2026.** Recorded under the reporting rules of 5 November 2026
+([`../../docs/revision-2026-11/`](../../docs/revision-2026-11/)); deviations D2-19 to D2-22 in
+[`../../docs/extension-deviations.md`](../../docs/extension-deviations.md).
+
+- **Packets.** Built on 12 November 2026 with `key_review_packets.py --cases ... --packet-label ...`, using the
+  four sets in [PACKETS.md](PACKETS.md) (6 cases each, 2 per workflow group). Each reviewer received four parts
+  covering all 24 cases and 90 criteria once: Reviewer 1 in the order A, B, C, D and Reviewer 2 in the order
+  D, C, B, A, so that a reviewer who stopped early would leave different cases unread.
+- **Coverage.** Key reviewer 1 returned all four parts. Key reviewer 2 returned nothing by the stop date of
+  27 November 2026. With one return, there is no reviewer-to-reviewer agreement to report.
+- **Result.** All 90 criteria judged Correct and all 90 locators judged supporting. In the returned files, one
+  criterion (W1-08, criterion 3) was left blank; the author asked by email and the reviewer replied Correct and
+  Yes on 29 November 2026. The returned file was not edited. Overall, 21 reference answers were judged acceptable,
+  1 "Yes with changes" (W1-06; the comment explains why the answer is sound and proposes no specific change) and
+  2 left blank (W3-03, W3-07). Ten comments suggest clearer wording or checking current rules; none marks a
+  criterion wrong. Counts: [`answer_key_review_summary.csv`](../../results/aggregate/answer_key_review_summary.csv).
+- **Keys.** Unchanged. The frozen keys and all scores stand as locked.
+- **Consent.** The reviewer consented in writing to being named in the paper. In this repository the reviewers
+  are identified only as Key reviewer 1 and Key reviewer 2, and the returned files are not published.
+- **What it does not show.** One reviewer is one reading. The review validates the keys against the supplied
+  excerpts, not any scoring decision made with them.
+
+SHA-256 of the eight part files as built on 12 November 2026:
+
+| Part | Reviewer 1 | Reviewer 2 |
+|---|---|---|
+| 1 of 4 | `f921e80f403397502141817d6945981a90b1fdcf70f5f57aed3c007abf9b1481` | `65d16de3ea375b1f38099a34c44ce2fc3aa38bb8e3ff8ec7fa3b90553132645d` |
+| 2 of 4 | `2c7a1e10a36cb9c00a779241964fb0d070a88ca18a0ec676ba2200ae3acbe744` | `15903fe042560beba1c8a23812f8e40af01e4376e85304cea622d137dad4d02d` |
+| 3 of 4 | `3635260a081ffdb3194ad0b4f9ddbf278d0b0b37ffc3df99183f7b550a4f4c4e` | `94ffb608f1b5f374217891293917b3aac451f7e19632738068ea017b638f3a32` |
+| 4 of 4 | `215ffc33872fce71a779f6ff12f1fbd1afefa3e381afd5766f7858d66494c604` | `26442f338b17d9e037a205fa1dbbe1f639b72bdadb962b205d3d718ed969fb6b` |
+
+*Earlier status (20 September 2026), kept for the record:* no packet had been generated for sending, no
+reviewer had been approached, and no return existed.
