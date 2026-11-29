@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.2.1 (30 November 2026)
+
+A correction to 1.2.0, made before the EDUNINE revision deadline.
+
+- **A third further reviewer.** The E1 Core return arrived on the stop date, 27 November 2026, but was saved outside
+  the returns folder and missed at the first intake. It is now included: three further reviewers (an instructor, a
+  certified public accountant and a K-12 basic education teacher) scored 22 responses on 18 answers. Agreement with
+  the researcher: acceptability 18 of 22 (kappa −0.07), serious error 21 of 22 (kappa 0 by construction), exact
+  severity 13 of 22, criteria 68 of 78. No reviewer rated any answer serious; the one researcher-rated serious answer
+  reviewed is still the one rated Minor (`results/aggregate/further_reviewer_agreement.csv`, D2-23, D2-27).
+- **Reviewer privacy.** Per-packet results no longer carry the reviewer's role, so that no individual's results can be
+  linked to a named person. Further reviewers are numbered by packet letter.
+
 ## 1.2.0 (29 November 2026)
 
 The revision for EDUNINE 2027, which accepted the conference version subject to revisions on 5 November 2026.

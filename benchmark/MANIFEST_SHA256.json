@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29",
+ "generated": "2026-11-30",
  "algorithm": "SHA-256",
  "scope": "benchmark/, code/frozen_2026-09-15/, results/, extensions/ (all files except this manifest)",
  "files": {
@@ -99,7 +99,7 @@
   "results/Analysis_Workbook_Extension.xlsx": "ae6883b8baa7b8b96223dca21c0da913c3be58535ae75871cb40da2871d80de3",
   "results/Analysis_Workbook_FINAL.xlsx": "907ec39f5aa6618715d52a4658fc14e88a02228f1b036805faa93a24f6bd45d6",
   "results/Analysis_Workbook_Supplement_v2.xlsx": "13a2b273c49207b77fa6ac6b9bc5480fed37b8f402a60d0200fdd99331b7d1f7",
-  "results/README.md": "f208555fd073faca86ae19e470cd2cf0f06f79480137b214f761a7d041d3616c",
+  "results/README.md": "de9210b95786838db8ea9fa5982ccc32eaf5c2fd709a8f7abe318163498ca5ac",
   "results/VERIFIED_RESULTS.json": "72ad742ef269c0e162657977ea435b55d74ac3c17ce2ec61ace79b73facb4dfb",
   "results/aggregate/ai_judge_primary_agreement.csv": "e7c204f56d5a33149f9a3e01164cd1c159adc759cec9def5be9c46bc58e655ab",
   "results/aggregate/ai_judge_primary_distribution.csv": "f4fe9680cab2492b6202b78df13e3f3e8bb570459dbfea62df94a70916be63b1",
@@ -111,7 +111,7 @@
   "results/aggregate/claude_extension_checks.csv": "69ae7cdf5cd3b48478d4fd89fde0afa05bfae14c1a9a0a6fe80bffea899d2fb8",
   "results/aggregate/coverage.csv": "1eb780d8762605a6fabbe4b8e106b7f02acf905337bead5ca36806076eceb840",
   "results/aggregate/document_extension_runs.csv": "9e91478ff43b8260b43a230eca47610294d2b4427410092e1ca82a1a437637a3",
-  "results/aggregate/further_reviewer_agreement.csv": "7e883c18b11ed98b53ceba7a0f42b2cb07495402a419fbf0e56c9e0fb9c90d30",
+  "results/aggregate/further_reviewer_agreement.csv": "4816214bb9d933f9760fcb1e37f7222267fafc4b31bc1893a622f9cb684c15bd",
   "results/aggregate/handling_vs_score.csv": "e6973c9ca949e80bd0ec4b2c24e0c31fae7649cafa9889d2dbf86a054dbd98d1",
   "results/aggregate/metered_costs.csv": "0cd6062f4b5b2315b5d319a804ad6821dcab892cba948bbf752424162c5f41f8",
   "results/aggregate/model_contrast.csv": "e82df89efece5205448f78ffa4b4793c2d462593fa4213b543ec90c1f0760e3c",

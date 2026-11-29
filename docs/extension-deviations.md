@@ -332,9 +332,11 @@ stated, and no reviewer-to-reviewer agreement, because there is one return.
 
 ## D2-23. Further scoring returns, coverage as it turned out (29 November 2026)
 
-**What happened.** Of the packets out, A2 Core (an instructor) and F2 Core and Optional (an audit professional)
-were returned: 16 responses on 14 answers. D2, C2, E1 Core and F1 Core v2 were not returned by the stop date of
-27 November 2026; B1, B2 and E2 were never sent. Returns were opened after the stop date, at intake on 29 November 2026.
+**What happened.** Of the packets out, A2 Core, F2 Core and Optional, and E1 Core were returned by the stop date:
+22 responses on 18 answers, from three reviewers (an instructor, a certified public accountant and a K-12 basic
+education teacher; which packet each held is not published, so results cannot be tied to a person).
+D2, C2 and F1 Core v2 were not returned by the stop date of 27 November 2026; B1, B2 and E2 were never sent. The E1
+return was missed at the first intake (D2-27). Returns were opened after the stop date, at intake on 29 November 2026.
 
 **How it is reported.** Separately from the 22 September responses, as counts with kappa, in
 [../results/aggregate/further_reviewer_agreement.csv](../results/aggregate/further_reviewer_agreement.csv).
@@ -379,3 +381,15 @@ by case, configuration and repetition, with their collection receipts.
 matching the SHA-256 recorded at the score lock) and receipts. Re-run through `code/rerun/benchmark.py`, they give
 96 of 96 recorded check decisions and the published quotation counts. The judge aliases can now be matched to runs
 by their text; the masking key files stay unpublished.
+
+## D2-27. A return received on the stop date was missed at the first intake (29 November 2026)
+
+**What happened.** The E1 Core return arrived on 27 November 2026, the stop date, but was saved outside the returns
+folder, so the first intake on 29 November read only A2 and F2 and reported two further reviewers (16 responses on 14
+answers). The author pointed it out the same day. It was then read with the same reader and compared with the same
+locked scores.
+
+**How it is reported.** Included, because it arrived within the stop date: three further reviewers, 22 responses on
+18 answers. The paper was corrected (v9) for the revision upload due 30 November 2026. One further reviewer rated one
+of the two answers shared by every packet Minor, where the researcher had rated it None; agreement on acceptability rose from 12 of 16 to 18 of 22,
+and no reviewer rated any answer serious.
