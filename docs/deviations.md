@@ -12,7 +12,7 @@ The addendum was written for the working packages. Their names map to this repos
 | Package 24 (document-evidence extension) | [`extensions/document-evidence/`](../extensions/document-evidence/) |
 | Package 25 (matched Claude answers, masked forms) | Not published; its identity key is private. Aggregates are in [`results/aggregate/claude_extension_ai_judge.csv`](../results/aggregate/claude_extension_ai_judge.csv) |
 | Package 26 (AI judge, Claude answers) | [`extensions/ai-judge-claude/`](../extensions/ai-judge-claude/) |
-| `private/`, `scoring/`, `reviewers/returned/`, `analysis/` | Not published (masking keys, per-answer scores, reviewer returns). Aggregate outputs are in [`results/aggregate/`](../results/aggregate/) |
+| `private/`, `scoring/`, `reviewers/returned/`, `analysis/` | Not published (masking keys, reviewer returns). Aggregate outputs are in [`results/aggregate/`](../results/aggregate/). Since 29 November 2026 the per-answer scores and the 96 answers are published in [`results/per-answer/`](../results/per-answer/) and [`results/primary-answers/`](../results/primary-answers/) |
 | R001–R144 | Masked answer IDs. The mapping from masked ID to model, repetition and pathway is withheld |
 | "R-" codes such as R-31a | Placeholder IDs used while drafting the paper |
 
