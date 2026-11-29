@@ -282,8 +282,8 @@ and as designed after the natural errors were known. Every result matched the re
 
 **What happened.** A peer reviewer of EDUNINE 2027 paper 142 asked whether the primary answers, collected by
 hand through the Codex interface, could have drawn on tools or project files. The re-collection prepared on
-27 September 2026 was registered on OSF on 12 November 2026 (<https://osf.io/fvt7p>, embargoed until
-31 December 2027) and collected the same day: 48 answers, one per case per configuration, under pinned
+27 September 2026 was registered on OSF on 12 November 2026 (<https://osf.io/krmjc>, DOI 10.17605/OSF.IO/KRMJC; embargoed
+until 31 December 2027, then made public early by the author on 29 November 2026) and collected the same day: 48 answers, one per case per configuration, under pinned
 identifiers, with no tools.
 
 **Departures noted during the run.** OpenRouter routed all 48 judgments through the host Relace, where the
