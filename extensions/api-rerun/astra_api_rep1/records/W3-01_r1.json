@@ -1,0 +1,40 @@
+{
+  "answer_id": "W3-01_r1",
+  "case_id": "W3-01",
+  "repetition": 1,
+  "model_requested": "openai/gpt-6-astra",
+  "started_at": "2026-11-12T12:20:12+08:00",
+  "finished_at": "2026-11-12T12:20:19+08:00",
+  "seconds": 7.0,
+  "attempts": 1,
+  "prompt_sha256": "f152cc62a816ba8e75177cac1472e0dd793319f92993cbad7986e70df942569f",
+  "error": null,
+  "model_answered": "openai/gpt-6-astra",
+  "provider": "OpenAI",
+  "generation_id": "gen-1794457212-bjFjOEtlVortIUUdxqJe",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1174,
+    "completion_tokens": 451,
+    "total_tokens": 1625,
+    "cost": 0.0372175,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1171,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0372175,
+      "upstream_inference_prompt_cost": 0.0146675,
+      "upstream_inference_completions_cost": 0.02255
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd_reported": 0.0372175
+}

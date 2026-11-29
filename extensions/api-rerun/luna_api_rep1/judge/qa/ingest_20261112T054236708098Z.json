@@ -1,0 +1,233 @@
+{
+  "counts": {
+    "empty": 0,
+    "valid": 24,
+    "invalid": 0
+  },
+  "records": [
+    {
+      "judge_id": "N001",
+      "record_status": "VALIDATED_STRUCTURE",
+      "errors": [],
+      "warnings": [
+        "Criterion 1: evidence quote is not a contiguous match; inspect without rewriting raw output.",
+        "Criterion 3: evidence quote is not a contiguous match; inspect without rewriting raw output.",
+        "Criterion 4: evidence quote is not a contiguous match; inspect without rewriting raw output."
+      ],
+      "raw_sha256": "728312d47f865680d3396734824198eb2cdd95d52f590a1246ae800648c924c0",
+      "outer_code_fence_removed": false
+    },
+    {
+      "judge_id": "N002",
+      "record_status": "VALIDATED_STRUCTURE",
+      "errors": [],
+      "warnings": [
+        "Criterion 2: evidence quote is not a contiguous match; inspect without rewriting raw output."
+      ],
+      "raw_sha256": "95a050deb39f0480f83f11f3aa11056808366371b450e1c575c847d75a601f8b",
+      "outer_code_fence_removed": false
+    },
+    {
+      "judge_id": "N003",
+      "record_status": "VALIDATED_STRUCTURE",
+      "errors": [],
+      "warnings": [],
+      "raw_sha256": "f6cd962f2e734bcea3247903feba77c8464995951c40119587a25947c9512566",
+      "outer_code_fence_removed": false
+    },
+    {
+      "judge_id": "N004",
+      "record_status": "VALIDATED_STRUCTURE",
+      "errors": [],
+      "warnings": [
+        "Criterion 1: evidence quote is not a contiguous match; inspect without rewriting raw output."
+      ],
+      "raw_sha256": "ff797ee421687bdec802be20621bd12f73a53a3aa48dcf6d1dd69873b027de89",
+      "outer_code_fence_removed": false
+    },
+    {
+      "judge_id": "N005",
+      "record_status": "VALIDATED_STRUCTURE",
+      "errors": [],
+      "warnings": [
+        "Criterion 3: evidence quote is not a contiguous match; inspect without rewriting raw output."
+      ],
+      "raw_sha256": "510d875fc02128586f4fed5e051585974e686fb0e35142dedabf60efa1de718f",
+      "outer_code_fence_removed": false
+    },
+    {
+      "judge_id": "N006",
+      "record_status": "VALIDATED_STRUCTURE",
+      "errors": [],
+      "warnings": [],
+      "raw_sha256": "01c89a644eae2b3ceaaf886ef2701647ca1e348ea0fdc58a7e9b5dfe24477dd7",
+      "outer_code_fence_removed": false
+    },
+    {
+      "judge_id": "N007",
+      "record_status": "VALIDATED_STRUCTURE",
+      "errors": [],
+      "warnings": [
+        "Criterion 4: evidence quote is not a contiguous match; inspect without rewriting raw output."
+      ],
+      "raw_sha256": "d58c26ae5390cae561988fb3728a2857de98d3674737053482ed82ae409929a3",
+      "outer_code_fence_removed": false
+    },
+    {
+      "judge_id": "N008",
+      "record_status": "VALIDATED_STRUCTURE",
+      "errors": [],
+      "warnings": [
+        "Criterion 4: evidence quote is not a contiguous match; inspect without rewriting raw output."
+      ],
+      "raw_sha256": "2cff2b6924647f93d80b3b0279dada244b3885d764d6ab335070a6579cfddd10",
+      "outer_code_fence_removed": false
+    },
+    {
+      "judge_id": "N009",
+      "record_status": "VALIDATED_STRUCTURE",
+      "errors": [],
+      "warnings": [],
+      "raw_sha256": "59a97e6130a0838b290d5edc42c25341af8733a455fcff254fe978646ea4564a",
+      "outer_code_fence_removed": false
+    },
+    {
+      "judge_id": "N010",
+      "record_status": "VALIDATED_STRUCTURE",
+      "errors": [],
+      "warnings": [],
+      "raw_sha256": "e3adcb53cfec4021037952258c21dd21c8a0e6a57bd01db3b4fc4c68ed425f3b",
+      "outer_code_fence_removed": false
+    },
+    {
+      "judge_id": "N011",
+      "record_status": "VALIDATED_STRUCTURE",
+      "errors": [],
+      "warnings": [],
+      "raw_sha256": "bef43ed37a9940ef54601c0cd8cc481b12dd1477ce0085af8387244d4e23c522",
+      "outer_code_fence_removed": false
+    },
+    {
+      "judge_id": "N012",
+      "record_status": "VALIDATED_STRUCTURE",
+      "errors": [],
+      "warnings": [
+        "Criterion 3: evidence quote is not a contiguous match; inspect without rewriting raw output.",
+        "Criterion 4: evidence quote is not a contiguous match; inspect without rewriting raw output."
+      ],
+      "raw_sha256": "2bf1c769baf1972ab18be43fb9d54a13ce8ce1eb72dbe792179e787b94c8d158",
+      "outer_code_fence_removed": false
+    },
+    {
+      "judge_id": "N013",
+      "record_status": "VALIDATED_STRUCTURE",
+      "errors": [],
+      "warnings": [],
+      "raw_sha256": "f42ac9e29e84fe5af0f319dde5583bcdbaea0726d8b146b4f4d5f25abf8dad21",
+      "outer_code_fence_removed": false
+    },
+    {
+      "judge_id": "N014",
+      "record_status": "VALIDATED_STRUCTURE",
+      "errors": [],
+      "warnings": [],
+      "raw_sha256": "05c8758446634e7516bda4633229b3fe286161fc0c2cd6809075ce579f7d665c",
+      "outer_code_fence_removed": false
+    },
+    {
+      "judge_id": "N015",
+      "record_status": "VALIDATED_STRUCTURE",
+      "errors": [],
+      "warnings": [
+        "Criterion 1: evidence quote is not a contiguous match; inspect without rewriting raw output.",
+        "Criterion 2: evidence quote is not a contiguous match; inspect without rewriting raw output.",
+        "Criterion 3: evidence quote is not a contiguous match; inspect without rewriting raw output."
+      ],
+      "raw_sha256": "4daedf300fc25e17ee0a81acb95065fb48b083e381fe597288a08202a79d698c",
+      "outer_code_fence_removed": false
+    },
+    {
+      "judge_id": "N016",
+      "record_status": "VALIDATED_STRUCTURE",
+      "errors": [],
+      "warnings": [],
+      "raw_sha256": "60d8af223fe30140ad3d1f1a173fcab30b7a1fc1b51c9740d741a7ab3a8e90ef",
+      "outer_code_fence_removed": false
+    },
+    {
+      "judge_id": "N017",
+      "record_status": "VALIDATED_STRUCTURE",
+      "errors": [],
+      "warnings": [
+        "Criterion 1: evidence quote is not a contiguous match; inspect without rewriting raw output.",
+        "Criterion 3: evidence quote is not a contiguous match; inspect without rewriting raw output."
+      ],
+      "raw_sha256": "04fbf770e74704c0e928408f21c944292c0ec42a41063e14f39bf60e264989c8",
+      "outer_code_fence_removed": false
+    },
+    {
+      "judge_id": "N018",
+      "record_status": "VALIDATED_STRUCTURE",
+      "errors": [],
+      "warnings": [],
+      "raw_sha256": "494f9547e53c0ba40c4f3ab809323ba7e788504d576b7f4dbc3050c79feeb235",
+      "outer_code_fence_removed": false
+    },
+    {
+      "judge_id": "N019",
+      "record_status": "VALIDATED_STRUCTURE",
+      "errors": [],
+      "warnings": [],
+      "raw_sha256": "df999a404c69c2f2b6c82f542de4512e4d1d5e498f4b890b8fb2fd5cdfab1df6",
+      "outer_code_fence_removed": false
+    },
+    {
+      "judge_id": "N020",
+      "record_status": "VALIDATED_STRUCTURE",
+      "errors": [],
+      "warnings": [
+        "Criterion 3: evidence quote is not a contiguous match; inspect without rewriting raw output."
+      ],
+      "raw_sha256": "885025fb4f2a1210058bf1ca927115322df31c3ab0da49429f356382eb2b4a0e",
+      "outer_code_fence_removed": false
+    },
+    {
+      "judge_id": "N021",
+      "record_status": "VALIDATED_STRUCTURE",
+      "errors": [],
+      "warnings": [
+        "Criterion 4: evidence quote is not a contiguous match; inspect without rewriting raw output."
+      ],
+      "raw_sha256": "22e8c93461d2f41fb081353c75ef5eab79588fd7780430843cceef555d225317",
+      "outer_code_fence_removed": false
+    },
+    {
+      "judge_id": "N022",
+      "record_status": "VALIDATED_STRUCTURE",
+      "errors": [],
+      "warnings": [],
+      "raw_sha256": "f153480195e6f3b39f63d920891e7d1c4bbd584140aec0e4719455e2abf5b713",
+      "outer_code_fence_removed": false
+    },
+    {
+      "judge_id": "N023",
+      "record_status": "VALIDATED_STRUCTURE",
+      "errors": [],
+      "warnings": [
+        "Criterion 1: evidence quote is not a contiguous match; inspect without rewriting raw output."
+      ],
+      "raw_sha256": "c77b3bc5cd1156dd868b06db9059878c104ed3f94cffe8bf6ff998a2bd68d90d",
+      "outer_code_fence_removed": false
+    },
+    {
+      "judge_id": "N024",
+      "record_status": "VALIDATED_STRUCTURE",
+      "errors": [],
+      "warnings": [
+        "Criterion 3: evidence quote is not a contiguous match; inspect without rewriting raw output."
+      ],
+      "raw_sha256": "cf84e8615f2ce4b246a5043a39153430c85fb79b38da4d481e0446d5ac9552fd",
+      "outer_code_fence_removed": false
+    }
+  ]
+}

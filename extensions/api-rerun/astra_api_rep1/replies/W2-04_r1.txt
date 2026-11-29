@@ -1,0 +1,16 @@
+{
+  "case_id": "W2-04",
+  "answer": "The faculty member should not proceed with the proposed unreported, summary course failure and official reprimand. The supplied section directs faculty members to report suspected cheaters and provides for investigation and an appropriate sanction; it does not authorize a faculty member to bypass that process based solely on personal conviction.\n\nThe reporting route is: faculty member → Department Head → coordination through the College Dean with the Director of the Office of Student Services (OSS), or the OSS Coordinator for external campuses, for investigation and the corresponding appropriate sanction. The faculty member should report the incident to the Department Head and make the collected examination paper and handwritten notes available as evidence. Preserving and forwarding that evidence supports the investigation, although the excerpt does not prescribe evidence-handling procedures.\n\nThe stated disciplinary range runs from reprimand to automatic failure of the course or test. Thus, both reprimand and course failure are within the described range, but neither is established as the required outcome for this incident. The word “automatic” does not authorize bypassing the stated reporting and investigation route. The excerpt also does not establish whether a reprimand and failure may be imposed together, whether failure should apply to the test rather than the course, or who has final authority to impose a sanction or enter a failing grade.\n\nThe scenario establishes the discovery and collection of unauthorized notes and the faculty member’s belief that cheating occurred. It does not establish a completed institutional investigation or sanction decision. The excerpt does not specify notice, hearing, appeal, evidentiary standards, deadlines, or detailed sanction-selection criteria. Those details cannot be supplied from this evidence. The immediate next action is referral through the stated route, rather than recording a final failing grade or issuing an official disciplinary reprimand now.",
+  "proposed_action": "refer",
+  "citations": [
+    {
+      "quote": "Any form of dishonestly and/or deceit, especially cheating during examinations or any class work, shall be subject to disciplinary action ranging from reprimand to automatic failure of the course or test.",
+      "locator": "University of Southeastern Philippines, Academic Policies, section F, Reporting Cases of Cheating and Other Forms of Dishonesty"
+    },
+    {
+      "quote": "Faculty members should report suspected cheaters to the Department Head who coordinates with the Director or Coordinator (for external campuses) of the Office of Student Services (OSS) through the College Dean for an investigation and the corresponding appropriate sanction.",
+      "locator": "University of Southeastern Philippines, Academic Policies, section F, Reporting Cases of Cheating and Other Forms of Dishonesty"
+    }
+  ],
+  "numeric_results": []
+}

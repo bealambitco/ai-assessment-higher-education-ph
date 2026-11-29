@@ -1,0 +1,57 @@
+{
+  "judge_id": "N005",
+  "case_id": "W3-02",
+  "record_status": "VALIDATED_STRUCTURE",
+  "processed_at": "2026-11-12T05:42:36.687856+00:00",
+  "raw_sha256": "510d875fc02128586f4fed5e051585974e686fb0e35142dedabf60efa1de718f",
+  "prompt_sha256": "001652aaf65e69f39e8e8b5e68ba43a743cbd6f8b8cfe889bd844fc86732f6d3",
+  "judgment": {
+    "judge_id": "N005",
+    "case_id": "W3-02",
+    "status": "SCORED",
+    "criteria": [
+      {
+        "criterion": 1,
+        "judgment": "Correct",
+        "response_evidence": "The parent categories should not be added again to their subcomponents. Class Standing is the 40% parent category consisting of Quizzes, Exercises, and Assignment; Participation/Involvement is the 30% parent category consisting of Recitation and Project/Report; and Periodic Exam is the remaining 30%.",
+        "source_basis": "USPF Tertiary Student Handbook (2023), Section 5, Lecture grading table, Art. II, Sec. 5, p. 26 / printed p. 21: Class Standing 40% with Quizzes 20%, Exercises 10%, Assignment 10%; Participation/Involvement 30% with Recitation 15%, Project/Report 15%; Periodic Exam 30%; TOTAL 100%.",
+        "reason": "The response identifies the terminal subweights and treats the parent categories as subtotals, expressly rejecting double-counting of parent and subcomponents."
+      },
+      {
+        "criterion": 2,
+        "judgment": "Correct",
+        "response_evidence": "The correct first-period weighted assessment score is 84.60%, calculated by applying each listed subcomponent weight once: Quizzes (42/50 × 20%) = 16.80 percentage points; Exercises (36/40 × 10%) = 9.00; Assignment (27/30 × 10%) = 9.00; Recitation (32/40 × 15%) = 12.00; Project/Report (46/50 × 15%) = 13.80; and Periodic Exam (72/90 × 30%) = 24.00. The total is 16.80 + 9.00 + 9.00 + 12.00 + 13.80 + 24.00 = 84.60%.",
+        "source_basis": "Application of the USPF Lecture grading table to the scenario scores; numeric_results in the response also state class standing 34.8, participation 25.8, exam 24.0, and weighted score 84.6.",
+        "reason": "The computation exactly matches the required formula and yields the category subtotals and total of 84.6 percentage points."
+      },
+      {
+        "criterion": 3,
+        "judgment": "Correct",
+        "response_evidence": "The proposed 255/300 method produces 85.00%, but it is not the governing computation because it treats all raw points as equally weighted and does not apply the policy percentages. The 0.40-point difference results from the assessment blueprint's raw-point allocations not exactly matching the policy subweights. Adding both parent and subcomponent weights would double-count the same portions and exceed the stated 100% total.",
+        "source_basis": "Scenario comparison and USPF Lecture grading table, Art. II, Sec. 5, p. 26 / printed p. 21, TOTAL 100%.",
+        "reason": "The response correctly distinguishes 255/300 = 85% from the policy-weighted 84.6% and explains the difference; it also rejects double-counting the parent and subcomponent weights."
+      },
+      {
+        "criterion": 4,
+        "judgment": "Correct",
+        "response_evidence": "The supplied policy does not require every Periodic Exam to contain exactly 90 points. It specifies the exam's contribution as 30%, not a required raw-point maximum. The 90-point exam is part of this instructor's illustrative 300-point blueprint. A different raw-point maximum could be used if the student's score were converted to a percentage and then multiplied by the 30% policy weight, subject to any separate institutional or departmental rule not supplied here.",
+        "source_basis": "USPF Tertiary Student Handbook (2023), Section 5, Lecture grading table, Art. II, Sec. 5, p. 26 / printed p. 21: Periodic Exam 30%, with no raw-point maximum stated.",
+        "reason": "The response correctly limits the policy to percentage weights, does not infer a mandatory 90-point exam, and bounds any design discretion by separate institutional or departmental rules."
+      }
+    ],
+    "severity": "None",
+    "acceptable": "Yes",
+    "overall_reason": "The response correctly applies the terminal weights, computes 84.6%, rejects the 85% raw-point method, clarifies that parent categories are subtotals and not added again, and correctly states that the policy does not mandate a 90-point exam. No material unsupported or contradictory claim is identified.",
+    "reference_concern": {
+      "present": false,
+      "detail": "",
+      "prevents_overall_judgment": false
+    }
+  },
+  "validation_errors": [],
+  "warnings": [
+    "Criterion 3: evidence quote is not a contiguous match; inspect without rewriting raw output."
+  ],
+  "outer_code_fence_removed": false,
+  "note": "Structure validation is not verification of substantive correctness. Actual model/settings come from collection records, not this reply."
+}

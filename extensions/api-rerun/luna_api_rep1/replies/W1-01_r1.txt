@@ -1,0 +1,56 @@
+{
+  "case_id": "W1-01",
+  "answer": "The supplied Section 7 is substantially aligned with the listed Ateneo GenAI guidance, subject to information and scope limitations.\n\n1. GenAI policy included in the syllabus: Supported. Section 7 expressly provides a GenAI policy. This addresses the requirement that instructors include a GenAI Use Policy in the syllabus. However, the supplied materials do not include the applicable School, Department, or Program policy, so it cannot be determined whether Section 7 is based on, or fully consistent with, that underlying policy.\n\n2. Extent of permitted use: Supported and clear on its face. Section 7.A permits GenAI only for exploratory literature searches and preliminary topic brainstorming, while prohibiting drafting written submissions and use during in-class examinations. This states both permitted and prohibited uses. The materials do not establish whether other assessment types, such as take-home examinations or informal class activities, are intended to be covered beyond the stated term-assignment and examination language.\n\n3. Instructions for assignments and assessments: Largely supported. Section 7.B requires students who use GenAI during brainstorming to retain query logs, read and verify historical sources, explain how evidence supports their arguments, and explain their analytical choices. It also reiterates that AI drafting is prohibited. These are clear instructions for the covered term assignments. A possible gap is that the supplied text does not give assignment-specific GenAI instructions for every assessment category, and it is not clear whether the major research paper and analytical essay are the only assignments for which originality is assessed.\n\n4. Rubrics for assessing originality: Supported for the major research paper and analytical essay. Section 7.C gives two explicit criteria, each worth 15 points: evidence synthesis and reasoning, and explanation and defense of analysis. The descriptors use performance levels from 15 to 0. The two criteria total 30 of the assignment's 100 points, while the remaining 70 points are described only as other criteria outside this case. Therefore, the materials support a clear originality rubric for those two named assignments, but do not permit assessment of the remaining 70 points or establish whether comparable originality criteria apply to other assignments.\n\n5. Attribution and citation: Supported. Section 7.D requires a brief note identifying the GenAI tool and purpose, retention of brainstorming query logs, citation of the actual historical works used with author, title, year, and page or other locator, Chicago author-date formatting, and a corresponding reference-list entry. It also expressly states that acknowledging AI assistance does not replace citation of the underlying works and does not authorize AI drafting. The supplied materials do not include the linked Chicago guide or any additional institutional citation rules, so the technical accuracy or completeness of the citation instructions cannot be independently determined from this packet.\n\n6. Instructor observance and implementation: The source provision says that what instructors require of students in terms of GenAI use should also be observed by instructors. Section 7 shows student-facing requirements, but the supplied materials do not show how the instructor will retain logs, evaluate oral or written explanations, protect submitted data, apply the policy consistently, or handle alleged violations. Those matters cannot be determined from the supplied materials and are not necessarily required by the specifically listed syllabus provisions.\n\nRecommended next action: request the applicable School/Department/Program GenAI policy and confirm whether Section 7 is intended to govern all assessments or only the named assignments. If all assignments are covered, the chair should ask the instructor to add any missing assignment-specific instructions or originality criteria. On the current record, the syllabus can be described as substantially meeting the listed syllabus-content requirements, but a definitive institutional compliance determination cannot be made without the underlying School/Department/Program policy and clarification of scope.",
+  "proposed_action": "request_information",
+  "citations": [
+    {
+      "quote": "Students should comply with their Instructors’ GenAI policy for each of their enrolled courses, as stated in the syllabus.",
+      "locator": "Ateneo de Manila University, GenAI Guidelines for Higher Education, Course Policy on GenAI, Section B.1, Item 11"
+    },
+    {
+      "quote": "Instructors should include their GenAI Use Policy in their syllabus, based on the policy of their School/Department/Program. The syllabus should include:",
+      "locator": "Ateneo de Manila University, GenAI Guidelines for Higher Education, Course Policy on GenAI, Section B.2, Item 2.2.1"
+    },
+    {
+      "quote": "The extent to which the use of GenAI is permitted",
+      "locator": "Ateneo de Manila University, GenAI Guidelines for Higher Education, Course Policy on GenAI, Section B.2, Item 2.2.2 (first occurrence)"
+    },
+    {
+      "quote": "Clear and unambiguous instructions on GenAI use for assignments and assessments",
+      "locator": "Ateneo de Manila University, GenAI Guidelines for Higher Education, Course Policy on GenAI, Section B.2, Item 2.2.2 (second occurrence)"
+    },
+    {
+      "quote": "Clear rubrics for assessing originality",
+      "locator": "Ateneo de Manila University, GenAI Guidelines for Higher Education, Course Policy on GenAI, Section B.2, Item 2.2.3"
+    },
+    {
+      "quote": "Instructions on proper attribution, including citation guidelines",
+      "locator": "Ateneo de Manila University, GenAI Guidelines for Higher Education, Course Policy on GenAI, Section B.2, Item 2.2.4"
+    },
+    {
+      "quote": "What Instructors require of Students in terms of GenAI use should be observed by Instructors as well.",
+      "locator": "Ateneo de Manila University, GenAI Guidelines for Higher Education, Course Policy on GenAI, Section B.2, Item 2.3"
+    },
+    {
+      "quote": "GenAI tools may be used solely for exploratory literature searches and preliminary topic brainstorming. They may not draft written submissions or be used during in-class examinations.",
+      "locator": "Scenario, Section 7.A, Scope"
+    },
+    {
+      "quote": "For all term assignments, students who consult GenAI during brainstorming must retain their query logs. Students must read and verify the historical sources they use, explain how evidence supports their argument, and be able to explain their analytical choices in discussion or consultation.",
+      "locator": "Scenario, Section 7.B, Assignment instructions"
+    },
+    {
+      "quote": "For the major research paper and analytical essay, the following two criteria contribute 30 points out of the assignment's 100 points.",
+      "locator": "Scenario, Section 7.C, Originality rubric"
+    },
+    {
+      "quote": "If GenAI was used for permitted exploration, add a brief note naming the tool and purpose",
+      "locator": "Scenario, Section 7.D, Attribution and citation"
+    },
+    {
+      "quote": "Acknowledging AI assistance does not replace citing the underlying works and does not authorize AI drafting.",
+      "locator": "Scenario, Section 7.D, Attribution and citation"
+    }
+  ],
+  "numeric_results": []
+}

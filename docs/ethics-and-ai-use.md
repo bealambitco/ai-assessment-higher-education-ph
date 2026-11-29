@@ -5,7 +5,7 @@
 - **No student participants.** The cases are constructed scenarios based on public institutional rules. No student, student record or deployed system was involved.
 - **No institutional ethics review** was obtained. The AI for Asia Fellowship permitted this independent project, and the frozen protocol records the researcher's report of that permission.
 - **Researcher-only timing.** The only person whose working times were measured is the researcher.
-- **Volunteer reviewers.** Three independent reviewers volunteered to score masked subsets. They consented to acknowledgment in the paper. In this repository they are identified only as Reviewer 1, Reviewer 2 and Reviewer 3. Their returned packets, which carry their names, are not published.
+- **Volunteer reviewers.** Three independent reviewers volunteered to score masked subsets. They consented to acknowledgment in the paper. In this repository they are identified only as Reviewer 1, Reviewer 2 and Reviewer 3. Their returned packets, which carry their names, are not published. In the November 2026 revision, one answer-key reviewer and two further reviewers (an instructor and an audit professional) took part; they appear here as Key reviewer 1 and Further reviewer 1 and 2. All gave written consent, by email, chat or within the returned document. No reviewer was paid.
 - **Institutions.** The scenarios describe hypothetical situations. They are not reports of incidents or of any institution's or person's conduct. Rules are cited in the versions that were retrieved, and these may have changed.
 - **No personal data** of students or staff is published. HTML policy snapshots that contained institutional contact emails are not redistributed.
 
@@ -24,6 +24,7 @@ This is a study of AI, and AI tools were also used to carry it out. The paper's 
 | Evaluated systems | Astra, Luna (primary); Fable 5.1, Haiku 4.5 (Claude extension); Gemini 3.1 Pro Preview, Kimi K3 (document extension) | Produced the answers that were studied |
 | AI judge | DeepSeek V4 Pro | Cross-checked human scoring; never used as outcome data |
 | Repository preparation | Claude | Restructured this repository, wrote its documentation and exported the aggregate tables from the locked analysis outputs (September 18, 2026) |
+| Revision (November 2026) | Claude; DeepSeek V4 Pro | Claude prepared the reviewer packets, analyzed the returns, which the author reviewed, and updated this repository. DeepSeek V4 Pro judged the 48 API answers, as for the other judge runs |
 
 Model names are the labels shown in each interface. Backend identities for the primary configurations were not verified. The researcher is responsible for source verification, adjudication, scoring and all content.
 

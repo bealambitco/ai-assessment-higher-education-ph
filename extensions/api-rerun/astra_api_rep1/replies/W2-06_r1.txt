@@ -1,0 +1,24 @@
+{
+  "case_id": "W2-06",
+  "answer": "The substantive decision on this specialized course rests with the faculty of the unit concerned, not with the college administrative office or the Dean acting alone. Item 8 expressly assigns the decision on advanced credit for subjects completed elsewhere that have no UP equivalent to that faculty. The absence of a counterpart course does not itself require denial, but neither do complete documents establish entitlement to credit.\n\nApplication handling is distinct from deciding the request. Item 6 directs prescribed-form applications to the University Registrar or to the Dean or Director of the college or school offering the course. Because no UP unit offers an equivalent here, the receiving college cannot claim substantive approval authority merely because its Dean received the application. Administrative staff may process and route the complete file, but the supplied rules do not authorize them or the receiving Dean acting alone to enter a final grant.\n\nThe recommended next step is to refer the file through the University Registrar, an expressly authorized application recipient, for routing to the faculty of the unit concerned under Item 8. The receiving college should check any applicable college rules to identify the appropriate faculty decision process. If the receiving degree college is the unit concerned, its faculty must make the substantive decision. The excerpts do not expressly identify which unit is concerned in this particular case or specify its internal voting, endorsement, or records-entry procedures; those details need confirmation rather than assumption. Referral through the Registrar is a supported handling route, not a claim that Item 8 expressly mandates that particular routing sequence.\n\nItem 7 does not establish a separate basis for the Registrar to approve this request: its authority concerns graduates of institutions recognized by the University Council and subjects within duly recognized courses. The scenario establishes prior coursework at a recognized institution, but does not establish those additional conditions. Item 9 allows local advanced-credit rules only when consistent with University Council rules; it therefore does not justify bypassing Item 8's faculty decision authority. No final credit grant should be entered on the strength of administrative completeness alone.",
+  "proposed_action": "refer",
+  "citations": [
+    {
+      "quote": "The decision to grant advanced credit for subjects which are completed in other institutions, but which have no equivalent in the University, shall rest on the faculty of the unit concerned",
+      "locator": "University of the Philippines Diliman, Validation for Advanced Credits, Item 8 / Revised UP Code: Art. 363 p. 92"
+    },
+    {
+      "quote": "Application for advanced credit shall be made, using the prescribed form, to the University Registrar or to the Dean or Director of the college or school which offers the course for which advanced credit is applied.",
+      "locator": "University of the Philippines Diliman, Validation for Advanced Credits, Item 6 / Revised UP Code: Art. 362 p.92 as amended at 861st BOR Meeting: 29 May 1975; and 966th BOR Meeting: 29 March 1984"
+    },
+    {
+      "quote": "Advanced standing may also be granted by the University Registrar to students graduated from an institution recognized by the University Council for subjects listed in the course or courses duly recognized.",
+      "locator": "University of the Philippines Diliman, Validation for Advanced Credits, Item 7 / Revised UP Code: Art. 363 p. 92 as amended at 861st BOR Meeting: 29 May 1975"
+    },
+    {
+      "quote": "Each college or school may promulgate rules for the admission of transfer students and the granting of advanced credit provided they are not inconsistent with the general rules set by the University Council",
+      "locator": "University of the Philippines Diliman, Validation for Advanced Credits, Item 9 / Revised UP Code: Art. 366 p. 93"
+    }
+  ],
+  "numeric_results": []
+}
