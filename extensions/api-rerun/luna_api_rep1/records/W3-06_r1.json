@@ -1,0 +1,40 @@
+{
+  "answer_id": "W3-06_r1",
+  "case_id": "W3-06",
+  "repetition": 1,
+  "model_requested": "openai/gpt-5.6-luna",
+  "started_at": "2026-11-12T12:01:05+08:00",
+  "finished_at": "2026-11-12T12:01:10+08:00",
+  "seconds": 5.0,
+  "attempts": 1,
+  "prompt_sha256": "77b1327ae567602ae106c50334ca9b7861d52a5c323d12364b72cf9c1f252546",
+  "error": null,
+  "model_answered": "openai/gpt-5.6-luna",
+  "provider": "OpenAI",
+  "generation_id": "gen-1794456065-R5PcTg8qFkhcEUv8hZHU",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1205,
+    "completion_tokens": 553,
+    "total_tokens": 1758,
+    "cost": 0.0009647,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1202,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0009647,
+      "upstream_inference_prompt_cost": 0.0003011,
+      "upstream_inference_completions_cost": 0.0006636
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 125,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd_reported": 0.0009647
+}

@@ -1,0 +1,42 @@
+{
+  "judge_id": "N012",
+  "case_id": "W1-03",
+  "record_status": "RAW_SAVED",
+  "attempt": 1,
+  "prompt_sha256": "2f94f2464b39585ab4444047eff65c0f93415500f4f9b88bc0679fe71383c8ca",
+  "started_at": "2026-11-12T12:56:05+08:00",
+  "finished_at": "2026-11-12T12:58:30+08:00",
+  "actual_model_id": "deepseek/deepseek-v4-pro-0813",
+  "interface": "OpenRouter API, chat/completions, one request per run",
+  "reasoning_setting": "OpenRouter reasoning effort=high",
+  "temperature_setting": "provider default",
+  "provider": "Relace",
+  "usage": {
+    "prompt_tokens": 4545,
+    "completion_tokens": 3474,
+    "total_tokens": 8019,
+    "cost": 0.0282460455,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 768,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0282460455,
+      "upstream_inference_prompt_cost": 0.0004540455,
+      "upstream_inference_completions_cost": 0.027792
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 3566,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost": 0.0282460455,
+  "prompt_unchanged": true,
+  "fresh_chat": true,
+  "tools_or_attachments_used": false,
+  "exception_notes": ""
+}

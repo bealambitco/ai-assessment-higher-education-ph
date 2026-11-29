@@ -1,0 +1,20 @@
+{
+  "case_id": "W3-06",
+  "answer": "Under section IV-c, a usage policy must be defined for each grading component, but the provision expressly excludes components that do not involve submissions, including recitation. The In-class Oral Recitation is evaluated live and involves no written, digital, or electronic submission; therefore, it is not required to contain an AI-use declaration, and its blank policy field does not establish a deficiency under the supplied provision. The Laboratory Programming & Analytics Exercises, Midterm Written Examination, and Final Capstone Analytics Project each involve submissions, so each requires a declared AI-use policy. The draft declares policies for all three: respectively, 'free to use,' 'banned,' and 'free to use.' The finding is limited to per-component policy coverage under section IV-c. The supplied evidence does not assess whether those selected policies are substantively appropriate under any other rule.",
+  "proposed_action": "explain",
+  "citations": [
+    {
+      "quote": "A usage policy must be defined for each component in the grading system.",
+      "locator": "De La Salle University Generative AI Policy, section IV-c, grading-component declaration, Sentence 1"
+    },
+    {
+      "quote": "Components that do not involve submissions (e.g., attendance or recitation) are not required to have a usage policy.",
+      "locator": "De La Salle University Generative AI Policy, section IV-c, grading-component declaration, Sentence 2"
+    },
+    {
+      "quote": "For example, if a course's grading system is broken down into 20% class activities, 30% final exam, and 50% project, a possible declaration would be to say that the generative AI usage policy is 'free to use' for the class activities and the project, but 'banned' for the exams.",
+      "locator": "De La Salle University Generative AI Policy, section IV-c, grading-component declaration, Sentence 3"
+    }
+  ],
+  "numeric_results": []
+}

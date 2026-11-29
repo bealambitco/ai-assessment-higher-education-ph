@@ -127,7 +127,7 @@ across the 136 kept runs; both are reported rather than reconciled away.
 | Low-resource models | Can open-weight models in the 8B–30B range hold the required form? | Collected; unread |
 | Whole documents | Does the short excerpt limit the answers? | Collected; unread |
 | Rule discovery | What happens when no passage is selected for the model? | Collected; unread |
-| Answer-key review | Are the keys themselves sound? | Packets prepared, held for a later round |
+| Answer-key review | Are the keys themselves sound? | Done in November 2026 by one of two reviewers: all 90 criteria correct; [status](answer-key-review/README.md#status) |
 | Second timer | Does a second person's checking time look like the first's? | Not yet run |
 
 ## What these arms cannot show yet

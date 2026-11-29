@@ -1,6 +1,6 @@
 # Results
 
-This folder holds **aggregate tables only**: counts, rates and summaries by model, pathway, workflow group or packet. It contains no per-answer scores, model-to-answer mapping or reviewer identities. The CSV tables also contain no masked answer IDs. The workbook names only the three Claude answers that were confirmation-scored (R117, R120, R130), with their case, as amendment D30 does, and without model labels. The tables were written by [../code/supplement/export_public_tables.py](../code/supplement/export_public_tables.py) from the analysis over all 96 primary answers: the 48 locked on September 18, 2026 at 13:09 +08:00, and the 48 scored afterwards, by September 27, 2026, in the order fixed in [../docs/scoring-plan.md](../docs/scoring-plan.md). The locked judgments were not revised, and [scoring-completion-record.json](scoring-completion-record.json) fixes the completed score files by their SHA-256 hashes.
+This folder holds aggregate tables (counts, rates and summaries by model, pathway, workflow group or packet) and, since 29 November 2026, the researcher's per-answer scores in [per-answer/](per-answer/) and the 96 answers in [primary-answers/](primary-answers/). It contains no masked-ID-to-model mapping and no reviewer identities. The CSV tables also contain no masked answer IDs. The workbook names only the three Claude answers that were confirmation-scored (R117, R120, R130), with their case, as amendment D30 does, and without model labels. The tables were written by [../code/supplement/export_public_tables.py](../code/supplement/export_public_tables.py) from the analysis over all 96 primary answers: the 48 locked on September 18, 2026 at 13:09 +08:00, and the 48 scored afterwards, by September 27, 2026, in the order fixed in [../docs/scoring-plan.md](../docs/scoring-plan.md). The locked judgments were not revised, and [scoring-completion-record.json](scoring-completion-record.json) fixes the completed score files by their SHA-256 hashes.
 
 The primary conditions are `astra` or `luna` × `direct` or `controlled`. Each condition has 48 scheduled answers, and all 48 have been scored.
 
@@ -40,6 +40,8 @@ dictionary. Correctness for the new arms is not established until the answers ar
 |---|---|
 | [aggregate/reviewer_agreement.csv](aggregate/reviewer_agreement.csv) | Agreement between the independent reviewers and the researcher: criterion 71/81, serious error 20/22, acceptability 20/22, exact severity 14/22, each with its two-by-two counts |
 | [aggregate/reviewer_agreement_by_packet.csv](aggregate/reviewer_agreement_by_packet.csv) | Coverage per packet. There are 3 reviewers and 4 packets; Reviewer 2 returned two packets |
+| [aggregate/further_reviewer_agreement.csv](aggregate/further_reviewer_agreement.csv) | November 2026 revision: two further reviewers against the researcher, 16 responses on 14 answers: acceptability 12/16 (kappa −0.10), serious error 15/16 (kappa 0 by construction), exact severity 10/16, criteria 47/56, by packet |
+| [aggregate/answer_key_review_summary.csv](aggregate/answer_key_review_summary.csv) | November 2026 revision: the independent review of all 24 answer keys by one higher-education expert: 90/90 criteria correct, 90/90 locators supporting, with the overall answers and comment counts |
 | [aggregate/ai_judge_primary_agreement.csv](aggregate/ai_judge_primary_agreement.csv) | AI judge against the researcher on all 96 answers: acceptability 94/96, serious error 94/96, exact severity 77/96, criterion judgments 342 of 360 |
 | [aggregate/ai_judge_primary_distribution.csv](aggregate/ai_judge_primary_distribution.csv) | AI-judge labels over all 96 answers (96 valid) |
 
@@ -55,7 +57,8 @@ dictionary. Correctness for the new arms is not established until the answers ar
 
 - Intervals are case-resampled percentile bootstraps. They describe sensitivity to which cases were included, not uncertainty about a population.
 - The per-item timing records (researcher's own, no model or pathway labels) are in [../docs/provenance/timing_2026-09-17/](../docs/provenance/timing_2026-09-17/).
-- Per-answer scores and masking keys stay withheld until the independent key review and the second, blinded marker are complete, so that neither can see the researcher's judgments (see [../docs/data-statement.md](../docs/data-statement.md)).
+- Per-answer scores are in [per-answer/](per-answer/), published once every blind review had ended; `python3 -B code/supplement/check_per_answer_scores.py` rebuilds Table 3 from them. The masking keys stay withheld (see [../docs/data-statement.md](../docs/data-statement.md)).
+- The API re-collection of November 2026 is in [../extensions/api-rerun/](../extensions/api-rerun/), with its own results table.
 
 ## Files kept for the record
 

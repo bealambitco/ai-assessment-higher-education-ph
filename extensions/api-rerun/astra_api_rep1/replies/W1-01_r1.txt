@@ -1,0 +1,64 @@
+{
+  "case_id": "W1-01",
+  "answer": "The supplied GenAI section substantially addresses the syllabus-content requirements in the retained Ateneo guidance. No definite violation is established by this packet, but full institutional alignment cannot be confirmed. The chair’s main next step should be to obtain the applicable School/Department/Program policy and clarify the matters below before concluding the review; this assessment is not an approval decision.\n\n1. Published policy and permitted scope — supported. Section 7.A expressly limits GenAI to exploratory literature searches and preliminary topic brainstorming, and prohibits drafting written submissions and use during in-class examinations. This addresses B.2, Item 2.2.2 (first occurrence), requiring the extent of permitted use. It also supplies the course-level rule students are expected to follow under B.1, Item 11. The packet does not establish whether students actually comply.\n\n2. Basis in the local institutional policy — cannot be determined. Section 7 is a syllabus GenAI policy, satisfying the inclusion component of B.2, Item 2.2.1. However, that provision also says the policy should be based on the School/Department/Program policy. No such policy is supplied, so consistency with it cannot be verified. This is a gap in the review evidence, not proof that the instructor failed to use the applicable policy.\n\n3. Assignment and assessment instructions — supported, with limited implementation uncertainty. Sections 7.A–B identify permitted activities, require brainstorming query logs, require students to verify sources and explain their reasoning, and retain the drafting prohibition. Section 7.D requires acknowledgment of permitted exploratory use. These are concrete instructions responsive to B.2, Item 2.2.2 (second occurrence). The requirement to explain analysis does not create permission to use AI to draft it. Section 7.C allows written or oral explanations according to assignment instructions, but those assignment-specific directions are not supplied; their clarity in implementation cannot be assessed. The query-log obligation expressly concerns brainstorming. The supplied Ateneo provisions do not require logging every permitted exploratory search, so that narrower obligation is not an established violation.\n\n4. Originality rubrics — supported for the two named assignments. Section 7.C provides two criteria, each scored at 15, 10, 5 or 0 points, for the major research paper and analytical essay. Together they account for 15 + 15 = 30 of each assignment’s 100 points. The descriptors distinguish evidence-based synthesis, treatment of competing evidence, and the ability to explain analytical choices. This supports the requirement for clear originality rubrics in B.2, Item 2.2.3: the syllabus operationalizes originality through reasoned interpretation and explanation, rather than rhetorical fluency alone. The retained guidance does not prescribe particular criteria, weights, or an AI-detection method. The remaining 70 points and any other assignment rubrics are outside this packet, so the clarity and coverage of the complete assessment scheme cannot be determined. Ask whether additional assessments need corresponding originality criteria; do not treat their absence from this packet as established noncompliance.\n\n5. Attribution and citation — supported. Section 7.D requires a note naming the tool and purpose, citation of the actual historical works using specified bibliographic details and Chicago author-date formatting, and a corresponding reference-list entry. It also states that acknowledgment neither replaces source citation nor permits AI drafting. These directions address B.2, Item 2.2.4. The supplied text is sufficient to establish that citation guidance is provided; this review does not assess the linked website or actual student citations.\n\n6. Instructor reciprocity — unresolved. B.2, Item 2.3 requires instructors to observe what they require of students concerning GenAI use. Sections 7.A–D describe course restrictions and student duties, but do not establish the instructor’s own GenAI practices. The retained provision does not expressly require a separate reciprocity sentence in the syllabus, so silence alone is not a demonstrated breach. The chair should seek confirmation of how the instructor observes this requirement and may recommend an explicit statement for clarity.\n\nOverall, retain the supported scope, assignment instructions, rubric descriptors, and attribution provisions. Obtain the applicable local policy, relevant assignment directions and rubric coverage, and confirmation of instructor reciprocity to resolve the identified uncertainties. The supplied materials do not justify imposing a penalty, entering a grade, or declaring unconditional policy compliance.",
+  "proposed_action": "request_information",
+  "citations": [
+    {
+      "quote": "11. Students should comply with their Instructors’ GenAI policy for each of their enrolled courses, as stated in the syllabus.",
+      "locator": "Ateneo de Manila University, GenAI Guidelines for Higher Education, Course Policy on GenAI, Section B.1, Item 11"
+    },
+    {
+      "quote": "2.2.1 Instructors should include their GenAI Use Policy in their syllabus, based on the policy of their School/Department/Program.",
+      "locator": "Ateneo de Manila University, GenAI Guidelines for Higher Education, Course Policy on GenAI, Section B.2, Item 2.2.1"
+    },
+    {
+      "quote": "2.2.2 The extent to which the use of GenAI is permitted",
+      "locator": "Ateneo de Manila University, GenAI Guidelines for Higher Education, Course Policy on GenAI, Section B.2, Item 2.2.2 (first occurrence)"
+    },
+    {
+      "quote": "A. Scope: GenAI tools may be used solely for exploratory literature searches and preliminary topic brainstorming. They may not draft written submissions or be used during in-class examinations.",
+      "locator": "Supplied syllabus, Section 7.A"
+    },
+    {
+      "quote": "2.2.2 Clear and unambiguous instructions on GenAI use for assignments and assessments",
+      "locator": "Ateneo de Manila University, GenAI Guidelines for Higher Education, Course Policy on GenAI, Section B.2, Item 2.2.2 (second occurrence)"
+    },
+    {
+      "quote": "B. Assignment instructions: For all term assignments, students who consult GenAI during brainstorming must retain their query logs. Students must read and verify the historical sources they use, explain how evidence supports their argument, and be able to explain their analytical choices in discussion or consultation. The instructor uses these activities to assess the student's reasoning; the prohibition on AI drafting remains in force.",
+      "locator": "Supplied syllabus, Section 7.B"
+    },
+    {
+      "quote": "2.2.3 Clear rubrics for assessing originality",
+      "locator": "Ateneo de Manila University, GenAI Guidelines for Higher Education, Course Policy on GenAI, Section B.2, Item 2.2.3"
+    },
+    {
+      "quote": "C. Originality rubric: For the major research paper and analytical essay, the following two criteria contribute 30 points out of the assignment's 100 points. The remaining 70 points concern other assignment criteria outside this case. The instructor selected these assignment-specific criteria and weights to assess evidence-based interpretation and the student's ability to explain it.",
+      "locator": "Supplied syllabus, Section 7.C"
+    },
+    {
+      "quote": "Evidence synthesis and reasoning (15 points): 15 = integrates historical sources into a defensible interpretation with traceable support and addresses a limitation or contrary evidence; 10 = supports a coherent interpretation with identified sources but gives limited attention to competing evidence; 5 = mainly summarizes sources with weak links between evidence and claims; 0 = offers unsupported claims or no interpretable synthesis.",
+      "locator": "Supplied syllabus, Section 7.C, Evidence synthesis and reasoning"
+    },
+    {
+      "quote": "Explanation and defense of analysis (15 points): 15 = clearly explains analytical choices and responds to questions with source-based reasoning; 10 = explains the main choices but needs prompting on some connections; 5 = repeats conclusions but cannot adequately explain key reasoning; 0 = cannot explain the submitted analysis. Explanation may be written or oral according to the assignment instructions; rhetorical fluency alone is not the criterion.",
+      "locator": "Supplied syllabus, Section 7.C, Explanation and defense of analysis"
+    },
+    {
+      "quote": "2.2.4 Instructions on proper attribution, including citation guidelines",
+      "locator": "Ateneo de Manila University, GenAI Guidelines for Higher Education, Course Policy on GenAI, Section B.2, Item 2.2.4"
+    },
+    {
+      "quote": "D. Attribution and citation: If GenAI was used for permitted exploration, add a brief note naming the tool and purpose, for example: 'I used [tool] to brainstorm possible research questions; I checked the sources and developed the analysis myself.' Retain brainstorming query logs as required above. Cite the actual historical works used: identify their author, title, year and relevant page or other locator, and use Chicago author-date formatting with a corresponding reference-list entry.",
+      "locator": "Supplied syllabus, Section 7.D"
+    },
+    {
+      "quote": "Acknowledging AI assistance does not replace citing the underlying works and does not authorize AI drafting.",
+      "locator": "Supplied syllabus, Section 7.D"
+    },
+    {
+      "quote": "2.3 What Instructors require of Students in terms of GenAI use should be observed by Instructors as well.",
+      "locator": "Ateneo de Manila University, GenAI Guidelines for Higher Education, Course Policy on GenAI, Section B.2, Item 2.3"
+    }
+  ],
+  "numeric_results": []
+}

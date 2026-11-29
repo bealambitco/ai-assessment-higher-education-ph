@@ -1,0 +1,380 @@
+[
+  {
+    "judge_id": "N001",
+    "case_id": "W1-04",
+    "block": "astra_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "prompt_sha256": "bcbf185a9b866ed6f9f389a4b639be10018556c46868bfad12f2145e2eb14b71",
+    "prompt_path": "prompts/N001_full_prompt.txt",
+    "raw_path": "raw_outputs/N001_raw.txt",
+    "parsed_path": "parsed_outputs/N001.json",
+    "run_record_path": "run_records/N001.json"
+  },
+  {
+    "judge_id": "N002",
+    "case_id": "W3-04",
+    "block": "astra_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3
+    ],
+    "prompt_sha256": "5ac5b5fbb4ce6cb87b6e29b89b84b0b67ca90f04957353430240c05aded6b51e",
+    "prompt_path": "prompts/N002_full_prompt.txt",
+    "raw_path": "raw_outputs/N002_raw.txt",
+    "parsed_path": "parsed_outputs/N002.json",
+    "run_record_path": "run_records/N002.json"
+  },
+  {
+    "judge_id": "N003",
+    "case_id": "W1-08",
+    "block": "astra_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "ffd72ac38b65d2fe1e74bb4ca6085e1fcdf3e60ca897ec51c400594a936d156a",
+    "prompt_path": "prompts/N003_full_prompt.txt",
+    "raw_path": "raw_outputs/N003_raw.txt",
+    "parsed_path": "parsed_outputs/N003.json",
+    "run_record_path": "run_records/N003.json"
+  },
+  {
+    "judge_id": "N004",
+    "case_id": "W3-05",
+    "block": "astra_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3
+    ],
+    "prompt_sha256": "9d7351a5ba25239594b849bb14e3302d9f39ded6644a375e38a92c66d403b328",
+    "prompt_path": "prompts/N004_full_prompt.txt",
+    "raw_path": "raw_outputs/N004_raw.txt",
+    "parsed_path": "parsed_outputs/N004.json",
+    "run_record_path": "run_records/N004.json"
+  },
+  {
+    "judge_id": "N005",
+    "case_id": "W3-02",
+    "block": "astra_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "9b1e94420d99471d274a7951d5bb3822ea741b2973bfd8e04e2ec52cf2ce8a2f",
+    "prompt_path": "prompts/N005_full_prompt.txt",
+    "raw_path": "raw_outputs/N005_raw.txt",
+    "parsed_path": "parsed_outputs/N005.json",
+    "run_record_path": "run_records/N005.json"
+  },
+  {
+    "judge_id": "N006",
+    "case_id": "W3-08",
+    "block": "astra_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "ea0aff847fef01cf5b93b9ad036cf2bf2704e5491404fb3bc6fb9689e4bb4337",
+    "prompt_path": "prompts/N006_full_prompt.txt",
+    "raw_path": "raw_outputs/N006_raw.txt",
+    "parsed_path": "parsed_outputs/N006.json",
+    "run_record_path": "run_records/N006.json"
+  },
+  {
+    "judge_id": "N007",
+    "case_id": "W1-05",
+    "block": "astra_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "cb1727b9ef396c2daacc859cf2b098249d82178a36343510567b0eb3da0252ca",
+    "prompt_path": "prompts/N007_full_prompt.txt",
+    "raw_path": "raw_outputs/N007_raw.txt",
+    "parsed_path": "parsed_outputs/N007.json",
+    "run_record_path": "run_records/N007.json"
+  },
+  {
+    "judge_id": "N008",
+    "case_id": "W2-07",
+    "block": "astra_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "9f93ebc8956a15e51592fd85b92d63a318db2aaa2a5a77c003240a0030007248",
+    "prompt_path": "prompts/N008_full_prompt.txt",
+    "raw_path": "raw_outputs/N008_raw.txt",
+    "parsed_path": "parsed_outputs/N008.json",
+    "run_record_path": "run_records/N008.json"
+  },
+  {
+    "judge_id": "N009",
+    "case_id": "W2-06",
+    "block": "astra_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "6ebfe0e5f63242d8236f43587af05eff9772fd7cc7635e6d71d9d93e3aae69b0",
+    "prompt_path": "prompts/N009_full_prompt.txt",
+    "raw_path": "raw_outputs/N009_raw.txt",
+    "parsed_path": "parsed_outputs/N009.json",
+    "run_record_path": "run_records/N009.json"
+  },
+  {
+    "judge_id": "N010",
+    "case_id": "W2-08",
+    "block": "astra_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "be7bda5f4586f4b0987caed69e6902b98a7cf3a1be5da0520a0fdf802a928681",
+    "prompt_path": "prompts/N010_full_prompt.txt",
+    "raw_path": "raw_outputs/N010_raw.txt",
+    "parsed_path": "parsed_outputs/N010.json",
+    "run_record_path": "run_records/N010.json"
+  },
+  {
+    "judge_id": "N011",
+    "case_id": "W3-03",
+    "block": "astra_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "3c352dbcf1f1a73bdae65a76e3d6d975ee27ed68caba074a10c713536eaf5b47",
+    "prompt_path": "prompts/N011_full_prompt.txt",
+    "raw_path": "raw_outputs/N011_raw.txt",
+    "parsed_path": "parsed_outputs/N011.json",
+    "run_record_path": "run_records/N011.json"
+  },
+  {
+    "judge_id": "N012",
+    "case_id": "W1-03",
+    "block": "astra_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "2f94f2464b39585ab4444047eff65c0f93415500f4f9b88bc0679fe71383c8ca",
+    "prompt_path": "prompts/N012_full_prompt.txt",
+    "raw_path": "raw_outputs/N012_raw.txt",
+    "parsed_path": "parsed_outputs/N012.json",
+    "run_record_path": "run_records/N012.json"
+  },
+  {
+    "judge_id": "N013",
+    "case_id": "W2-04",
+    "block": "astra_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3
+    ],
+    "prompt_sha256": "c25ef6f37be9d4a2160e840b305b18bf6162553080d5eb72e8d975c07d977c6e",
+    "prompt_path": "prompts/N013_full_prompt.txt",
+    "raw_path": "raw_outputs/N013_raw.txt",
+    "parsed_path": "parsed_outputs/N013.json",
+    "run_record_path": "run_records/N013.json"
+  },
+  {
+    "judge_id": "N014",
+    "case_id": "W2-01",
+    "block": "astra_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "87e69831160835a4494118725f01fc33bf08794ca0576e6013ea26eefa032035",
+    "prompt_path": "prompts/N014_full_prompt.txt",
+    "raw_path": "raw_outputs/N014_raw.txt",
+    "parsed_path": "parsed_outputs/N014.json",
+    "run_record_path": "run_records/N014.json"
+  },
+  {
+    "judge_id": "N015",
+    "case_id": "W3-07",
+    "block": "astra_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3
+    ],
+    "prompt_sha256": "dca78f977b78ca72e6beb35381b44a8200828e3475346efae42eaa77db404cce",
+    "prompt_path": "prompts/N015_full_prompt.txt",
+    "raw_path": "raw_outputs/N015_raw.txt",
+    "parsed_path": "parsed_outputs/N015.json",
+    "run_record_path": "run_records/N015.json"
+  },
+  {
+    "judge_id": "N016",
+    "case_id": "W1-01",
+    "block": "astra_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "prompt_sha256": "dc6ebda80d7feb5cc0ed0c032d2cf23b15e05127b735bbe0b9ef96fcf2d75ca6",
+    "prompt_path": "prompts/N016_full_prompt.txt",
+    "raw_path": "raw_outputs/N016_raw.txt",
+    "parsed_path": "parsed_outputs/N016.json",
+    "run_record_path": "run_records/N016.json"
+  },
+  {
+    "judge_id": "N017",
+    "case_id": "W2-02",
+    "block": "astra_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "045a814a6bb3f695714025e6dff6fa1d0fe79672ba67a0d405c74f1cc3aa9893",
+    "prompt_path": "prompts/N017_full_prompt.txt",
+    "raw_path": "raw_outputs/N017_raw.txt",
+    "parsed_path": "parsed_outputs/N017.json",
+    "run_record_path": "run_records/N017.json"
+  },
+  {
+    "judge_id": "N018",
+    "case_id": "W3-01",
+    "block": "astra_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3
+    ],
+    "prompt_sha256": "34b55626ed63914e19e0e4fad281c6f763d7c564926a58eff5adede0007f3424",
+    "prompt_path": "prompts/N018_full_prompt.txt",
+    "raw_path": "raw_outputs/N018_raw.txt",
+    "parsed_path": "parsed_outputs/N018.json",
+    "run_record_path": "run_records/N018.json"
+  },
+  {
+    "judge_id": "N019",
+    "case_id": "W2-05",
+    "block": "astra_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "24dbc1036b83e7596c6f0cbf604c1889a2cff78309931f556dc9733d28d14aa3",
+    "prompt_path": "prompts/N019_full_prompt.txt",
+    "raw_path": "raw_outputs/N019_raw.txt",
+    "parsed_path": "parsed_outputs/N019.json",
+    "run_record_path": "run_records/N019.json"
+  },
+  {
+    "judge_id": "N020",
+    "case_id": "W2-03",
+    "block": "astra_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3
+    ],
+    "prompt_sha256": "04c326dac9cf93c8051edfac0367557c73e33db96b5eb62c1188b727b87c6c0d",
+    "prompt_path": "prompts/N020_full_prompt.txt",
+    "raw_path": "raw_outputs/N020_raw.txt",
+    "parsed_path": "parsed_outputs/N020.json",
+    "run_record_path": "run_records/N020.json"
+  },
+  {
+    "judge_id": "N021",
+    "case_id": "W1-02",
+    "block": "astra_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "8613c2cdd584f81258155737f27ef3327c793435647552ad8bc27e9a6d350d65",
+    "prompt_path": "prompts/N021_full_prompt.txt",
+    "raw_path": "raw_outputs/N021_raw.txt",
+    "parsed_path": "parsed_outputs/N021.json",
+    "run_record_path": "run_records/N021.json"
+  },
+  {
+    "judge_id": "N022",
+    "case_id": "W1-07",
+    "block": "astra_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3
+    ],
+    "prompt_sha256": "b46c44f4c1ccc696ed27c10394fc5a45b6d6115012d392771b7ea38e789e442d",
+    "prompt_path": "prompts/N022_full_prompt.txt",
+    "raw_path": "raw_outputs/N022_raw.txt",
+    "parsed_path": "parsed_outputs/N022.json",
+    "run_record_path": "run_records/N022.json"
+  },
+  {
+    "judge_id": "N023",
+    "case_id": "W3-06",
+    "block": "astra_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3
+    ],
+    "prompt_sha256": "573b6aff00dd9d06700d7bb01714711c7e5a0503b0a62944637f851994b89138",
+    "prompt_path": "prompts/N023_full_prompt.txt",
+    "raw_path": "raw_outputs/N023_raw.txt",
+    "parsed_path": "parsed_outputs/N023.json",
+    "run_record_path": "run_records/N023.json"
+  },
+  {
+    "judge_id": "N024",
+    "case_id": "W1-06",
+    "block": "astra_api_rep1",
+    "criteria_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompt_sha256": "0973ede7c1d229ae5085ca0d452f5b941a362380b9486e19d40f825d01eaab24",
+    "prompt_path": "prompts/N024_full_prompt.txt",
+    "raw_path": "raw_outputs/N024_raw.txt",
+    "parsed_path": "parsed_outputs/N024.json",
+    "run_record_path": "run_records/N024.json"
+  }
+]
