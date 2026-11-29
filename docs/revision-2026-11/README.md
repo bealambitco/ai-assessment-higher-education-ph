@@ -29,14 +29,14 @@ instructions rather than rules. Their SHA-256 values are listed so that they can
 | Answer-key review split into four parts per reviewer | 12 Nov 2026 | The parts sent; their hashes are in [../../extensions/answer-key-review/README.md](../../extensions/answer-key-review/README.md#status) | `052d41d1b55204dca9c7f69baf1927d5a4dca1f426dc06b5e1df990b5d6eaf6b` |
 
 The internal ethics notes of 6 November 2026 are not published. Departures from these rules are listed in
-[../extension-deviations.md](../extension-deviations.md), entries D2-18 to D2-26.
+[../extension-deviations.md](../extension-deviations.md), entries D2-18 to D2-27.
 
 ## What came back
 
 | Strand | Sent | Returned by the stop date | Result |
 |---|---|---|---|
 | Answer-key review | 2 reviewers, 4 parts each | Key reviewer 1, all 4 parts | 90 of 90 criteria correct, 90 of 90 locators supporting, no key changed ([summary](../../results/aggregate/answer_key_review_summary.csv)) |
-| Further scoring with the September packets | A2, C2, D2 (September); F2 Core and Optional, E1 Core, F1 Core v2 (November) | A2 Core (instructor); F2 Core and Optional (audit professional) | 16 responses on 14 answers; agreement with the researcher on acceptability 12 of 16 (kappa −0.10), serious error 15 of 16 (kappa 0 by construction), exact severity 10 of 16, criteria 47 of 56. The one researcher-rated serious answer reviewed was rated Minor ([table](../../results/aggregate/further_reviewer_agreement.csv)) |
+| Further scoring with the September packets | A2, C2, D2 (September); F2 Core and Optional, E1 Core, F1 Core v2 (November) | A2 Core; F2 Core and Optional; E1 Core (an instructor, a certified public accountant and a K-12 basic education teacher) | 22 responses on 18 answers; agreement with the researcher on acceptability 18 of 22 (kappa −0.07), serious error 21 of 22 (kappa 0 by construction), exact severity 13 of 22, criteria 68 of 78. The one researcher-rated serious answer reviewed was rated Minor ([table](../../results/aggregate/further_reviewer_agreement.csv)) |
 | API re-collection | 48 answers | 48 of 48 | All acceptable to the AI judge; one quotation found nowhere, so the registered reading gives no conclusion either way ([folder](../../extensions/api-rerun/)) |
 
 These returns are reported separately from the 22 responses returned in September 2026
