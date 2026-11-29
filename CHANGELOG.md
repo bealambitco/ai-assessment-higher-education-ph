@@ -24,8 +24,8 @@ Nothing frozen and no locked score was changed; everything below is reported bes
   unpublished.
 - **The 96 primary answers published by run**, with their collection receipts; re-running the checks on them
   reproduces all 96 recorded decisions (`results/primary-answers/`, D2-26).
-- **Rules and records.** The reporting rules, Amendment 1, Correction 1, the packet updates and the OSF record,
-  each hashed (`docs/revision-2026-11/`). The brief public period of the repository on 5 to 6 November 2026 is
+- **Rules and records.** The reporting rules, Amendment 1, Correction 1 and the OSF record, each hashed,
+  plus the hashes of three packet records the author keeps (`docs/revision-2026-11/`). The brief public period of the repository on 5 to 6 November 2026 is
   recorded (D2-25).
 - **Documentation.** README (origin of the study and the revision), data statement, results, extensions and
   ethics pages updated to match.

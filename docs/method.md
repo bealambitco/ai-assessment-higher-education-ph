@@ -88,7 +88,7 @@ Three comparison rules reuse the saved answers: withhold everything, block only 
   - **Serious withheld**: a serious answer that is withheld.
 - Unscored answers stay in the denominator of 48 per condition.
 - Analysis reports counts with denominators, compares case by case, and gives approximate case-resampled intervals. No significance tests or success thresholds are used.
-- Failure classes were not coded during scoring, so RQ2 is answered by inspecting which check withheld each answer (D4).
+- Failure classes were not coded during the first scoring stage (the 48 answers locked on 18 September 2026), so RQ2 is answered by inspecting which check withheld each answer (D4). The other 48 answers were scored with the extension scoring tool, which records failure classes ([failure-classes.md](failure-classes.md)); they are in [../results/per-answer/](../results/per-answer/).
 
 **Coverage.** At the first cutoff (September 18, 2026, 12:50 +08:00), 48 of 96 answers had been scored: 12 complete cases, in a balanced order fixed in advance by seed. All three workflow groups and all nine institutions were covered. Scores were locked at 13:09.
 
@@ -113,7 +113,7 @@ Scoring continued afterwards in a second stage, in an order fixed and published 
 
 ## Consistency checks
 
-- **Independent reviewers.** Two volunteer reviewers scored masked subsets against the same keys: 3 packets, 16 responses, 14 distinct answers. Their scores were compared with the researcher's only after the lock (D25).
+- **Independent reviewers.** Three volunteer reviewers scored masked subsets against the same keys: 4 packets, 22 responses, 18 distinct answers (at the first lock on 18 September 2026 the figures were two reviewers, 3 packets, 16 responses and 14 answers). Their scores were compared with the researcher's only after the lock (D25). The two further reviewers of November 2026 are reported separately ([revision-2026-11/](revision-2026-11/)).
 - **AI judge.** DeepSeek V4 Pro scored all 96 masked answers against the same keys (D29). Its judgments are agreement evidence, not outcome data.
 - **Repeat self-scoring** of 20 prespecified answers was planned but not completed (D28).
 

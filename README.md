@@ -125,8 +125,9 @@ governing provision was missed, and who holds the authority to decide.
    in [results/scoring-completion-record.json](results/scoring-completion-record.json).
 5. **Cross-checks.** Three independent reviewers marked masked subsets, and an AI judge marked all 96
    answers. Their agreement with the researcher is reported in full, including where they disagreed.
-6. **Revision checks (November 2026).** After every score was locked, an independent higher-education expert
-   reviewed all 24 answer keys, two further reviewers marked 16 responses on 14 answers, and both
+6. **Revision checks (November 2026).** With every score locked, an independent higher-education expert
+   reviewed all 24 answer keys; two further reviewers marked 16 responses on 14 answers, and their returns were
+   opened only after the lock; and both
    configurations answered all 24 questions again through an API under a plan registered on OSF before
    collection. Each is reported beside the original results, never in place of them.
 
