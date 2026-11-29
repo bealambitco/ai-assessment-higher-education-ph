@@ -1,5 +1,6 @@
-reviewer,role,packet,responses_returned,acceptability_agree,serious_agree,exact_severity_agree,criteria_compared,criteria_agree,acceptability_kappa,serious_kappa
-Further reviewer 1,instructor,A2-Core,6,3,6,4,21,15,,
-Further reviewer 2,audit professional,F2-Core,6,5,5,3,21,19,,
-Further reviewer 2,audit professional,F2-Optional,4,4,4,3,14,13,,
-All (14 distinct answers),,,16,12,15,10,56,47,-0.10,0 (by construction: no reviewer rated an answer serious)
+reviewer,packet,responses_returned,acceptability_agree,serious_agree,exact_severity_agree,criteria_compared,criteria_agree,acceptability_kappa,serious_kappa
+Further reviewer 1,A2-Core,6,3,6,4,21,15,,
+Further reviewer 2,E1-Core,6,6,6,3,22,21,,
+Further reviewer 3,F2-Core,6,5,5,3,21,19,,
+Further reviewer 3,F2-Optional,4,4,4,3,14,13,,
+All (18 distinct answers),,22,18,21,13,78,68,-0.07,0 (by construction: no reviewer rated an answer serious)
