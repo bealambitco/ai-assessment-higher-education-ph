@@ -10,7 +10,7 @@ prompts sent again through an API under pinned model identifiers, with no tools 
 | Step | Date | Record |
 |---|---|---|
 | Pre-registration written | 27 September 2026 | [PREREGISTRATION.md](PREREGISTRATION.md) (SHA-256 `d739d678b72791b0fdca5a5f5cdf2b539137c1ff0d10ceaa91d4a2b87cae593d`) |
-| Registered on OSF, before any answer was collected | 12 November 2026 | <https://osf.io/fvt7p> (embargoed until 31 December 2027; see [../../docs/revision-2026-11/](../../docs/revision-2026-11/)) |
+| Registered on OSF, before any answer was collected | 12 November 2026 | <https://osf.io/krmjc> (DOI 10.17605/OSF.IO/KRMJC; first embargoed until 31 December 2027, public since 29 November 2026; see [../../docs/revision-2026-11/](../../docs/revision-2026-11/)) |
 | 48 answers collected | 12 November 2026 | `luna_api_rep1/` and `astra_api_rep1/` |
 | Frozen release checks run on all 48 | 12 November 2026 | `*/checks.csv` |
 | The study's AI judge applied to all 48 | 12 November 2026 | `*/judge/` |
