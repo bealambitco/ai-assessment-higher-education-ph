@@ -17,7 +17,7 @@ results in [../../results/aggregate/](../../results/aggregate/) and [../../resul
 | [REPORTING_RULES_2026-11-05.md](REPORTING_RULES_2026-11-05.md) | 5 Nov 2026 | The new work (key review, second scoring, API re-run) and eight reporting rules: frozen materials stay frozen, disputed keys, agreement as counts and kappa, both ratings of the serious errors, the pre-registered reading, partial returns, returns unopened until the stop date (27 November 2026), and weakening results reported |
 | [REPORTING_RULES_AMENDMENT_1_2026-11-06.md](REPORTING_RULES_AMENDMENT_1_2026-11-06.md) | 6 Nov 2026 | Unused September packets replace the single second scorer; the order in which they are offered |
 | [REPORTING_RULES_CORRECTION_1_2026-11-06.md](REPORTING_RULES_CORRECTION_1_2026-11-06.md) | 6 Nov 2026 | Corrects the rules' statement that no packet had been sent: three packets (A2, C2, D2) had gone out in September 2026 |
-| [OSF_REGISTRATION_2026-11-12.md](OSF_REGISTRATION_2026-11-12.md) | 12 Nov 2026 | The OSF registration of the API re-collection (<https://osf.io/fvt7p>), made before any answer was collected |
+| [OSF_REGISTRATION_2026-11-12.md](OSF_REGISTRATION_2026-11-12.md) | 12 Nov 2026 | The OSF registration of the API re-collection (<https://osf.io/krmjc>), made before any answer was collected |
 
 Three operational packet records are kept by the author and not published, because they record working
 instructions rather than rules. Their SHA-256 values are listed so that they can be checked if they are released:

@@ -10,3 +10,10 @@
 - **Rule:** no API answer is collected until the registration is approved.
 
 In the paper, the link is withheld for anonymized review, the same way as the repository link.
+
+## Correction, 29 November 2026
+
+Recorded by Claude from the registration page the author shared. The link above, osf.io/fvt7p, is the
+registration's associated OSF project, which stays private. The registration itself is
+<https://osf.io/krmjc> (DOI 10.17605/OSF.IO/KRMJC), registered on 12 November 2026 at 11:48. The author ended the
+embargo early on 29 November 2026, so the registration is now public. Everything above is otherwise unchanged.

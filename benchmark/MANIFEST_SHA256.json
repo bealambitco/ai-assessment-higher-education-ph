@@ -1317,7 +1317,7 @@
   "extensions/answer-key-review/REVIEWER_INSTRUCTIONS.md": "61114a255bd7d6164fce0be0b25dcbc3f3ad6a3f47e93b5b882cb55ba19f2ba8",
   "extensions/answer-scoring/README.md": "517e49f65e17d1ae901806e91cf4692c70f874ee81e66c82715650ae3e16aa1c",
   "extensions/api-rerun/PREREGISTRATION.md": "d739d678b72791b0fdca5a5f5cdf2b539137c1ff0d10ceaa91d4a2b87cae593d",
-  "extensions/api-rerun/README.md": "2095be2be8474460b8a6369a6841071b6559743c0071496c214221559a1cf25b",
+  "extensions/api-rerun/README.md": "263d601f601acad44eb3e6ad07a3cb58bc4b8c299e9ac4a40359c2093697b515",
   "extensions/api-rerun/astra_api_rep1/checks.csv": "57a66122104fa9a446f53183b5876f7e5babdf33d7dfe9d08d17a3ae79da46ef",
   "extensions/api-rerun/astra_api_rep1/judge/00_START_HERE.md": "b66f79e57e02184f364f5b39843288042db5c35fb74486f32b6761112a0f7d43",
   "extensions/api-rerun/astra_api_rep1/judge/01_COLLECTION_INDEX.md": "4640c4ba9f98f374d4ce9c712fa4571f5a288da03db1a70df5a173a650d2a3ef",

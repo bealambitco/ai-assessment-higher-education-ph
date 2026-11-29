@@ -15,7 +15,7 @@ Nothing frozen and no locked score was changed; everything below is reported bes
   researcher-rated serious answer reviewed was rated Minor (`results/aggregate/further_reviewer_agreement.csv`,
   D2-19, D2-20, D2-23).
 - **API re-collection, now run.** Registered on OSF on 12 November 2026 before collection
-  (https://osf.io/fvt7p), then 48 answers collected under pinned identifiers with no tools. All 48 acceptable to
+  (https://osf.io/krmjc, DOI 10.17605/OSF.IO/KRMJC; public since 29 November 2026), then 48 answers collected under pinned identifiers with no tools. All 48 acceptable to
   the AI judge; one quotation found nowhere, so the registered reading gives no conclusion either way
   (`extensions/api-rerun/`, D2-18).
 - **Per-answer scores published.** All 96 locked scores and 360 criterion judgments, with
